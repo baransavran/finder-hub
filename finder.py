@@ -12,6 +12,7 @@ mydb = mysql.connector.connect(
 logs = ["#A=A#F=A#T=A#L=19,19#C=21#V=2.77#P=54#I=66077","#A=A#F=A#T=A#L=19,19#C=22#V=2.77#P=#I=66077", "#A=A#F=A#T=A#L=19,19#C=23#V=2.77#P=#I=66077",
 "#A=A#F=A#T=A#L=19,19#C=24#V=2.77#P=8Not: MODUL 1 1\n01001007 22/10/10 14:25\n09-01-007 GiriÅŸ/Ã‡Ä±kÄ±ÅŸ    \n8Start   \n--------------------------------\n#I=66077"]
 
+#Socket data
 Alarm = ""
 Failure=""
 TestButton=""
@@ -19,10 +20,11 @@ SignalStr=""
 VersionP = ""
 PaneleData = "P="
 Identity= ""
+
+#Enhanced with socket data
 Fire=False
 Malfunction=False
-
-
+Active = True
 
 try:
     s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -32,13 +34,29 @@ try:
 except:
     print("Socket Error!")
 
+conn.settimeout(20)
+
 while 1:
-    data = conn.recv(16384).decode('Windows-1254')
+    try:
+        data = conn.recv(16384).decode('Windows-1254')
+    except socket.timeout:
+        print("Socket timeout but ill continue ok :((")
+        if Active:
+            Alarm, Failure, TestButton, SignalStr, Counter, VersionP, PaneleData = None
+            sql = "INSERT INTO changelogger (TimeOccured, AlarmS, FailureS, TestButtonS, SignalStr, Counter, Version, PaneleData, Identity, Active, Fire, Malfunction) VALUES (now(), %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)"
+            val = (Alarm, Failure, TestButton, SignalStr, None, Counter, VersionP, PaneleData, Identity, False, False, False)
+            mycursor.execute(sql, val)
+            mydb.commit()
+            print(mycursor.rowcount, "record inserted.",data)
+        Active = False
+        continue
+    except OSError:
+        print("Data cannot received")
+
+    Active = True
+
     #data = logs[-1]
-    """
-    if not data:
-        break
-    """
+
     print(data)
     parts = data.split('#')
     print(parts)
@@ -76,11 +94,11 @@ while 1:
             Fire = False
             Malfunction = False
         mycursor = mydb.cursor()
-        sql = "INSERT INTO changelogger (TimeOccured, AlarmS, FailureS, TestButtonS, SignalStr, Counter, Version, PaneleData, Identity, Fire, Malfunction) VALUES (now(), %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)"
-        val = ( Alarm, Failure, TestButton, SignalStr, parts[5], VersionP, PaneleData, Identity, Fire, Malfunction)
+        sql = "INSERT INTO changelogger (TimeOccured, AlarmS, FailureS, TestButtonS, SignalStr, Counter, Version, PaneleData, Identity, Active, Fire, Malfunction) VALUES (now(), %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)"
+        val = ( Alarm, Failure, TestButton, SignalStr, parts[5], VersionP, PaneleData, Identity, Active, Fire, Malfunction)
         for valtoencode in val:
             #print(type(valtoencode))
-            if type(valtoencode) != bool:
+            if type(valtoencode) == str:
                 valtoencode = valtoencode.encode("utf-8")
         mycursor.execute(sql, val)
         mydb.commit()

@@ -12,8 +12,13 @@ $mysqli = new mysqli("localhost", "root", "root", "finder");
 if ($dbcon->connect_errno > 0) {
 	die("<b>DB Connection Error:</b> " . $dbcon->connect_error);
 }
-$sqlfire = $mysqli->query("SELECT `Fire`,`Identity` FROM changelogger ORDER BY logid DESC LIMIT 1");
-$sqlmalf = $mysqli->query("SELECT `Malfunction`,`Identity` FROM changelogger ORDER BY logid DESC LIMIT 1");
+
+$sqlStatus = $mysqli->query("SELECT `Identity`,`Active`,`Fire`,`Malfunction` FROM changelogger ORDER BY logid DESC LIMIT 1");
+
+$records = array();
+while ($row = mysqli_fetch_array($sqlStatus, MYSQLI_ASSOC)) {
+	$records[] = $row;
+}
 ?>
 
 <body id="panele">
@@ -25,7 +30,19 @@ $sqlmalf = $mysqli->query("SELECT `Malfunction`,`Identity` FROM changelogger ORD
 						<div class="bg-success">
 							<p class="text-white text-center p-1">Active</p>
 						</div>
-						<div></div>
+						<div>
+							<ul>
+								<p>
+									<?php
+									foreach ($records as $record) {
+										if ($record["Active"]) {
+											echo '<li class="text-dark device-list">' . $record["Identity"] . '</li>';
+										}
+									}
+									?>
+								</p>
+							</ul>
+						</div>
 					</div>
 				</div>
 				<div class="col-md-6">
@@ -37,9 +54,9 @@ $sqlmalf = $mysqli->query("SELECT `Malfunction`,`Identity` FROM changelogger ORD
 							<ul>
 								<p>
 									<?php
-									while ($row = mysqli_fetch_array($sqlfire, MYSQLI_ASSOC)) {
-										if ($row["Fire"]) {
-											echo '<li class="text-dark device-list">' . $row["Identity"] . '</li>';
+									foreach ($records as $record) {
+										if ($record["Fire"]) {
+											echo '<li class="text-dark device-list">' . $record["Identity"] . '</li>';
 										}
 									}
 									?>
@@ -56,9 +73,9 @@ $sqlmalf = $mysqli->query("SELECT `Malfunction`,`Identity` FROM changelogger ORD
 						<div>
 							<ul>
 								<?php
-								while ($row = mysqli_fetch_array($sqlmalf, MYSQLI_ASSOC)) {
-									if ($row["Malfunction"]) {
-										echo '<li class="text-dark device-list">' . $row["Identity"] . '</li>';
+								foreach ($records as $record) {
+									if ($record["Malfunction"]) {
+										echo '<li class="text-dark device-list">' . $record["Identity"] . '</li>';
 									}
 								}
 								?>
@@ -71,7 +88,17 @@ $sqlmalf = $mysqli->query("SELECT `Malfunction`,`Identity` FROM changelogger ORD
 						<div class="bg-secondary">
 							<p class="text-white text-center p-1">Offline</p>
 						</div>
-						<div></div>
+						<div>
+							<ul>
+								<?php
+								foreach ($records as $record) {
+									if (!$record["Active"]) {
+										echo '<li class="text-dark device-list">' . $record["Identity"] . '</li>';
+									}
+								}
+								?>
+							</ul>
+						</div>
 					</div>
 				</div>
 			</div>
