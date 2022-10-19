@@ -1,6 +1,5 @@
 import socket
 import mysql.connector
-from sqlalchemy import false, func
 
 mydb = mysql.connector.connect(
     host="localhost",

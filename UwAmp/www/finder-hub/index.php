@@ -5,7 +5,7 @@
 $page = $_SERVER['PHP_SELF'];
 $sec = "5";
 ?>
-<meta http-equiv="refresh" content="<?php echo $sec?>;URL='<?php echo $page?>'">
+<meta http-equiv="refresh" content="<?php echo $sec ?>;URL='<?php echo $page ?>'">
 
 <?php
 $mysqli = new mysqli("localhost", "root", "root", "finder");
@@ -34,15 +34,17 @@ $sqlmalf = $mysqli->query("SELECT `Malfunction`,`Identity` FROM changelogger ORD
 							<p class="text-white text-center p-1">Alarm</p>
 						</div>
 						<div>
-							<p class="text-dark">
-								<?php
-								while ($row = mysqli_fetch_array($sqlfire, MYSQLI_ASSOC)) {
-									if ($row["Fire"]) {
-										echo $row["Identity"] . '<br>';
+							<ul>
+								<p>
+									<?php
+									while ($row = mysqli_fetch_array($sqlfire, MYSQLI_ASSOC)) {
+										if ($row["Fire"]) {
+											echo '<li class="text-dark device-list">' . $row["Identity"] . '</li>';
+										}
 									}
-								}
-								?>
-							</p>
+									?>
+								</p>
+							</ul>
 						</div>
 					</div>
 				</div>
@@ -52,15 +54,15 @@ $sqlmalf = $mysqli->query("SELECT `Malfunction`,`Identity` FROM changelogger ORD
 							<p class="text-white text-center p-1">Malfunction</p>
 						</div>
 						<div>
-							<p class="text-dark">
+							<ul>
 								<?php
 								while ($row = mysqli_fetch_array($sqlmalf, MYSQLI_ASSOC)) {
 									if ($row["Malfunction"]) {
-										echo $row["Identity"] . '<br>';
+										echo '<li class="text-dark device-list">' . $row["Identity"] . '</li>';
 									}
 								}
 								?>
-							</p>
+							</ul>
 						</div>
 					</div>
 				</div>
@@ -86,6 +88,10 @@ $sqlmalf = $mysqli->query("SELECT `Malfunction`,`Identity` FROM changelogger ORD
 		margin-top: 1vh;
 		overflow: auto;
 		background-color: #fff;
+	}
+
+	.device-list {
+		padding: 10px;
 	}
 </style>
 
