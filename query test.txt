@@ -1,0 +1,11 @@
+SELECT `Identity`,`TimeOccured`,`PaneleData` IF(SELECT `id` FROM `changelogger` WHERE `PaneleData` LIKE '%Yangın%' > SELECT `id` FROM `changelogger` WHERE `PaneleData` LIKE '%Reset%') FROM `changelogger`
+
+
+
+select malfunction device
+
+SELECT `Identity` FROM changelogger WHERE `Malfunction`=True ORDER BY logid DESC LIMIT 1
+
+
+select last status of fire and device
+SELECT Fire,Malfunction,Identity FROM changelogger ORDER BY logid DESC LIMIT 1

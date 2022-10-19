@@ -1,0 +1,458 @@
+[Tue Oct 11 10:29:36.469866 2022] [ssl:warn] [pid 13536:tid 636] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Oct 11 10:29:36.471866 2022] [ssl:warn] [pid 13536:tid 636] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Oct 11 10:29:36.669427 2022] [ssl:warn] [pid 13536:tid 636] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Tue Oct 11 10:29:36.669937 2022] [ssl:warn] [pid 13536:tid 636] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Oct 11 10:29:36.669937 2022] [ssl:warn] [pid 13536:tid 636] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Oct 11 10:29:37.285874 2022] [mpm_winnt:notice] [pid 13536:tid 636] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Tue Oct 11 10:29:37.285874 2022] [mpm_winnt:notice] [pid 13536:tid 636] AH00456: Server built: Jan 28 2016 09:58:25
+[Tue Oct 11 10:29:37.285874 2022] [core:notice] [pid 13536:tid 636] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Tue Oct 11 10:29:37.292391 2022] [mpm_winnt:notice] [pid 13536:tid 636] AH00418: Parent: Created child process 5728
+[Tue Oct 11 10:29:38.321774 2022] [ssl:warn] [pid 5728:tid 656] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Oct 11 10:29:38.322275 2022] [ssl:warn] [pid 5728:tid 656] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Oct 11 10:29:38.478287 2022] [ssl:warn] [pid 5728:tid 656] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Tue Oct 11 10:29:38.478787 2022] [ssl:warn] [pid 5728:tid 656] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Oct 11 10:29:38.478787 2022] [ssl:warn] [pid 5728:tid 656] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Oct 11 10:29:38.523822 2022] [mpm_winnt:notice] [pid 5728:tid 656] AH00354: Child: Starting 64 worker threads.
+[Tue Oct 11 10:29:42.506311 2022] [:error] [pid 5728:tid 1320] [client ::1:53708] PHP Warning:  phpinfo(): It is not safe to rely on the system's timezone settings. You are *required* to use the date.timezone setting or the date_default_timezone_set() function. In case you used any of those methods and you are still getting this warning, you most likely misspelled the timezone identifier. We selected the timezone 'UTC' for now, but please set date.timezone to select your timezone. in C:\\UwAmp\\phpapps\\uwamp\\phpinfo.php on line 3
+[Tue Oct 11 10:29:42.506311 2022] [:error] [pid 5728:tid 1320] [client ::1:53708] PHP Stack trace:
+[Tue Oct 11 10:29:42.506311 2022] [:error] [pid 5728:tid 1320] [client ::1:53708] PHP   1. {main}() C:\\UwAmp\\phpapps\\uwamp\\phpinfo.php:0
+[Tue Oct 11 10:29:42.506311 2022] [:error] [pid 5728:tid 1320] [client ::1:53708] PHP   2. phpinfo() C:\\UwAmp\\phpapps\\uwamp\\phpinfo.php:3
+[Tue Oct 11 10:49:51.564856 2022] [authz_core:error] [pid 5728:tid 1320] [client 192.168.5.153:62330] AH01630: client denied by server configuration: C:/UwAmp/www/
+[Tue Oct 11 10:56:08.085350 2022] [mpm_winnt:crit] [pid 5728:tid 656] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 10:41:07.200083 2022] [ssl:warn] [pid 20472:tid 612] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:41:07.201083 2022] [ssl:warn] [pid 20472:tid 612] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:41:07.238068 2022] [core:warn] [pid 20472:tid 612] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 10:41:07.345605 2022] [ssl:warn] [pid 20472:tid 612] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:41:07.346096 2022] [ssl:warn] [pid 20472:tid 612] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:41:07.346096 2022] [ssl:warn] [pid 20472:tid 612] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:41:07.975799 2022] [mpm_winnt:notice] [pid 20472:tid 612] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 10:41:07.975799 2022] [mpm_winnt:notice] [pid 20472:tid 612] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 10:41:07.975799 2022] [core:notice] [pid 20472:tid 612] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 10:41:07.978799 2022] [mpm_winnt:notice] [pid 20472:tid 612] AH00418: Parent: Created child process 4692
+[Wed Oct 12 10:41:08.920811 2022] [ssl:warn] [pid 4692:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:41:08.921313 2022] [ssl:warn] [pid 4692:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:41:09.060799 2022] [ssl:warn] [pid 4692:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:41:09.061300 2022] [ssl:warn] [pid 4692:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:41:09.061300 2022] [ssl:warn] [pid 4692:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:41:09.097920 2022] [mpm_winnt:notice] [pid 4692:tid 620] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 10:46:45.594468 2022] [mpm_winnt:crit] [pid 4692:tid 620] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 10:46:51.799402 2022] [ssl:warn] [pid 19756:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:46:51.799881 2022] [ssl:warn] [pid 19756:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:46:51.834827 2022] [core:warn] [pid 19756:tid 608] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 10:46:51.933323 2022] [ssl:warn] [pid 19756:tid 608] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:46:51.933824 2022] [ssl:warn] [pid 19756:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:46:51.933824 2022] [ssl:warn] [pid 19756:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:46:51.967825 2022] [mpm_winnt:notice] [pid 19756:tid 608] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 10:46:51.967825 2022] [mpm_winnt:notice] [pid 19756:tid 608] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 10:46:51.967825 2022] [core:notice] [pid 19756:tid 608] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 10:46:51.970325 2022] [mpm_winnt:notice] [pid 19756:tid 608] AH00418: Parent: Created child process 14148
+[Wed Oct 12 10:46:52.864824 2022] [ssl:warn] [pid 14148:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:46:52.865826 2022] [ssl:warn] [pid 14148:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:46:52.996823 2022] [ssl:warn] [pid 14148:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:46:52.997325 2022] [ssl:warn] [pid 14148:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:46:52.997325 2022] [ssl:warn] [pid 14148:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:46:53.034325 2022] [mpm_winnt:notice] [pid 14148:tid 620] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 10:47:33.059958 2022] [mpm_winnt:crit] [pid 14148:tid 620] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 10:47:34.677327 2022] [ssl:warn] [pid 19048:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:47:34.677828 2022] [ssl:warn] [pid 19048:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:47:34.715827 2022] [core:warn] [pid 19048:tid 608] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 10:47:34.814826 2022] [ssl:warn] [pid 19048:tid 608] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:47:34.815326 2022] [ssl:warn] [pid 19048:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:47:34.815826 2022] [ssl:warn] [pid 19048:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:47:34.849378 2022] [mpm_winnt:notice] [pid 19048:tid 608] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 10:47:34.849378 2022] [mpm_winnt:notice] [pid 19048:tid 608] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 10:47:34.849878 2022] [core:notice] [pid 19048:tid 608] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 10:47:34.852828 2022] [mpm_winnt:notice] [pid 19048:tid 608] AH00418: Parent: Created child process 1940
+[Wed Oct 12 10:47:35.779328 2022] [ssl:warn] [pid 1940:tid 528] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:47:35.780328 2022] [ssl:warn] [pid 1940:tid 528] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:47:35.907827 2022] [ssl:warn] [pid 1940:tid 528] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:47:35.908327 2022] [ssl:warn] [pid 1940:tid 528] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:47:35.908327 2022] [ssl:warn] [pid 1940:tid 528] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:47:35.941828 2022] [mpm_winnt:notice] [pid 1940:tid 528] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 10:49:54.952586 2022] [mpm_winnt:crit] [pid 1940:tid 528] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 10:50:27.919743 2022] [ssl:warn] [pid 11492:tid 640] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:50:27.920243 2022] [ssl:warn] [pid 11492:tid 640] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:50:27.954297 2022] [core:warn] [pid 11492:tid 640] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 10:50:28.042258 2022] [ssl:warn] [pid 11492:tid 640] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:50:28.042758 2022] [ssl:warn] [pid 11492:tid 640] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:50:28.042758 2022] [ssl:warn] [pid 11492:tid 640] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:50:28.078295 2022] [mpm_winnt:notice] [pid 11492:tid 640] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 10:50:28.078295 2022] [mpm_winnt:notice] [pid 11492:tid 640] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 10:50:28.078295 2022] [core:notice] [pid 11492:tid 640] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 10:50:28.083787 2022] [mpm_winnt:notice] [pid 11492:tid 640] AH00418: Parent: Created child process 3380
+[Wed Oct 12 10:50:28.702295 2022] [ssl:warn] [pid 3380:tid 480] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:50:28.702818 2022] [ssl:warn] [pid 3380:tid 480] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:50:28.825754 2022] [ssl:warn] [pid 3380:tid 480] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:50:28.826285 2022] [ssl:warn] [pid 3380:tid 480] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:50:28.826285 2022] [ssl:warn] [pid 3380:tid 480] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:50:28.865245 2022] [mpm_winnt:notice] [pid 3380:tid 480] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 10:54:33.900855 2022] [mpm_winnt:crit] [pid 3380:tid 480] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 10:54:40.361698 2022] [ssl:warn] [pid 5840:tid 624] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:54:40.362194 2022] [ssl:warn] [pid 5840:tid 624] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:54:40.394666 2022] [core:warn] [pid 5840:tid 624] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 10:54:40.464731 2022] [ssl:warn] [pid 5840:tid 624] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:54:40.465232 2022] [ssl:warn] [pid 5840:tid 624] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:54:40.465232 2022] [ssl:warn] [pid 5840:tid 624] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:54:40.500158 2022] [mpm_winnt:notice] [pid 5840:tid 624] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 10:54:40.500158 2022] [mpm_winnt:notice] [pid 5840:tid 624] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 10:54:40.500158 2022] [core:notice] [pid 5840:tid 624] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 10:54:40.506708 2022] [mpm_winnt:notice] [pid 5840:tid 624] AH00418: Parent: Created child process 10812
+[Wed Oct 12 10:54:41.107199 2022] [ssl:warn] [pid 10812:tid 632] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:54:41.107716 2022] [ssl:warn] [pid 10812:tid 632] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:54:41.206732 2022] [ssl:warn] [pid 10812:tid 632] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:54:41.207230 2022] [ssl:warn] [pid 10812:tid 632] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:54:41.207230 2022] [ssl:warn] [pid 10812:tid 632] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:54:41.237661 2022] [mpm_winnt:notice] [pid 10812:tid 632] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 10:54:46.474617 2022] [mpm_winnt:crit] [pid 10812:tid 632] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 10:55:33.082523 2022] [ssl:warn] [pid 19368:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:55:33.083524 2022] [ssl:warn] [pid 19368:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:55:33.117492 2022] [core:warn] [pid 19368:tid 620] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 10:55:33.212023 2022] [ssl:warn] [pid 19368:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:55:33.212523 2022] [ssl:warn] [pid 19368:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:55:33.212523 2022] [ssl:warn] [pid 19368:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:55:33.247527 2022] [mpm_winnt:notice] [pid 19368:tid 620] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 10:55:33.247527 2022] [mpm_winnt:notice] [pid 19368:tid 620] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 10:55:33.247527 2022] [core:notice] [pid 19368:tid 620] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 10:55:33.250491 2022] [mpm_winnt:notice] [pid 19368:tid 620] AH00418: Parent: Created child process 18908
+[Wed Oct 12 10:55:34.198772 2022] [ssl:warn] [pid 18908:tid 628] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:55:34.199273 2022] [ssl:warn] [pid 18908:tid 628] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:55:34.323772 2022] [ssl:warn] [pid 18908:tid 628] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:55:34.324272 2022] [ssl:warn] [pid 18908:tid 628] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:55:34.324272 2022] [ssl:warn] [pid 18908:tid 628] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:55:34.360274 2022] [mpm_winnt:notice] [pid 18908:tid 628] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 10:56:05.428036 2022] [mpm_winnt:crit] [pid 18908:tid 628] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 10:56:11.205821 2022] [ssl:warn] [pid 15280:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:56:11.206821 2022] [ssl:warn] [pid 15280:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:56:11.245819 2022] [core:warn] [pid 15280:tid 608] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 10:56:11.350818 2022] [ssl:warn] [pid 15280:tid 608] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:56:11.351818 2022] [ssl:warn] [pid 15280:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:56:11.351818 2022] [ssl:warn] [pid 15280:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:56:11.389819 2022] [mpm_winnt:notice] [pid 15280:tid 608] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 10:56:11.389819 2022] [mpm_winnt:notice] [pid 15280:tid 608] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 10:56:11.389819 2022] [core:notice] [pid 15280:tid 608] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 10:56:11.393320 2022] [mpm_winnt:notice] [pid 15280:tid 608] AH00418: Parent: Created child process 19896
+[Wed Oct 12 10:56:12.284318 2022] [ssl:warn] [pid 19896:tid 544] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:56:12.284819 2022] [ssl:warn] [pid 19896:tid 544] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:56:12.421818 2022] [ssl:warn] [pid 19896:tid 544] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 10:56:12.422319 2022] [ssl:warn] [pid 19896:tid 544] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 10:56:12.422319 2022] [ssl:warn] [pid 19896:tid 544] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 10:56:12.454818 2022] [mpm_winnt:notice] [pid 19896:tid 544] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 10:59:54.008501 2022] [mpm_winnt:crit] [pid 19896:tid 544] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 11:03:27.455902 2022] [ssl:warn] [pid 5840:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:03:27.456921 2022] [ssl:warn] [pid 5840:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:03:27.494360 2022] [core:warn] [pid 5840:tid 608] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 11:03:27.595893 2022] [ssl:warn] [pid 5840:tid 608] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:03:27.596394 2022] [ssl:warn] [pid 5840:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:03:27.596394 2022] [ssl:warn] [pid 5840:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:03:27.639926 2022] [mpm_winnt:notice] [pid 5840:tid 608] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 11:03:27.639926 2022] [mpm_winnt:notice] [pid 5840:tid 608] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 11:03:27.639926 2022] [core:notice] [pid 5840:tid 608] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 11:03:27.642388 2022] [mpm_winnt:notice] [pid 5840:tid 608] AH00418: Parent: Created child process 6072
+[Wed Oct 12 11:03:28.650430 2022] [ssl:warn] [pid 6072:tid 556] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:03:28.650925 2022] [ssl:warn] [pid 6072:tid 556] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:03:28.796942 2022] [ssl:warn] [pid 6072:tid 556] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:03:28.797426 2022] [ssl:warn] [pid 6072:tid 556] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:03:28.797426 2022] [ssl:warn] [pid 6072:tid 556] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:03:28.830917 2022] [mpm_winnt:notice] [pid 6072:tid 556] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 11:06:24.154686 2022] [mpm_winnt:crit] [pid 6072:tid 556] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 11:06:33.135292 2022] [ssl:warn] [pid 20172:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:06:33.136292 2022] [ssl:warn] [pid 20172:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:06:33.170796 2022] [core:warn] [pid 20172:tid 620] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 11:06:33.291791 2022] [ssl:warn] [pid 20172:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:06:33.292293 2022] [ssl:warn] [pid 20172:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:06:33.292293 2022] [ssl:warn] [pid 20172:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:06:33.325791 2022] [mpm_winnt:notice] [pid 20172:tid 620] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 11:06:33.325791 2022] [mpm_winnt:notice] [pid 20172:tid 620] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 11:06:33.325791 2022] [core:notice] [pid 20172:tid 620] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 11:06:33.328292 2022] [mpm_winnt:notice] [pid 20172:tid 620] AH00418: Parent: Created child process 4356
+[Wed Oct 12 11:06:34.469293 2022] [ssl:warn] [pid 4356:tid 624] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:06:34.469793 2022] [ssl:warn] [pid 4356:tid 624] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:06:34.603792 2022] [ssl:warn] [pid 4356:tid 624] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:06:34.604293 2022] [ssl:warn] [pid 4356:tid 624] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:06:34.604293 2022] [ssl:warn] [pid 4356:tid 624] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:06:34.648799 2022] [mpm_winnt:notice] [pid 4356:tid 624] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 11:11:29.118209 2022] [mpm_winnt:crit] [pid 4356:tid 624] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 11:11:34.116243 2022] [ssl:warn] [pid 20060:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:11:34.116743 2022] [ssl:warn] [pid 20060:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:11:34.154878 2022] [core:warn] [pid 20060:tid 608] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 11:11:34.258911 2022] [ssl:warn] [pid 20060:tid 608] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:11:34.259406 2022] [ssl:warn] [pid 20060:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:11:34.259406 2022] [ssl:warn] [pid 20060:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:11:34.293433 2022] [mpm_winnt:notice] [pid 20060:tid 608] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 11:11:34.293433 2022] [mpm_winnt:notice] [pid 20060:tid 608] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 11:11:34.293433 2022] [core:notice] [pid 20060:tid 608] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 11:11:34.296931 2022] [mpm_winnt:notice] [pid 20060:tid 608] AH00418: Parent: Created child process 3216
+[Wed Oct 12 11:11:35.216400 2022] [ssl:warn] [pid 3216:tid 548] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:11:35.216908 2022] [ssl:warn] [pid 3216:tid 548] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:11:35.352968 2022] [ssl:warn] [pid 3216:tid 548] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:11:35.353466 2022] [ssl:warn] [pid 3216:tid 548] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:11:35.353466 2022] [ssl:warn] [pid 3216:tid 548] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:11:35.385897 2022] [mpm_winnt:notice] [pid 3216:tid 548] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 11:23:43.578119 2022] [mpm_winnt:crit] [pid 3216:tid 548] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 11:50:42.264391 2022] [ssl:warn] [pid 11104:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:50:42.266114 2022] [ssl:warn] [pid 11104:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:50:42.303412 2022] [core:warn] [pid 11104:tid 620] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 11:50:42.429877 2022] [ssl:warn] [pid 11104:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:50:42.430379 2022] [ssl:warn] [pid 11104:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:50:42.430878 2022] [ssl:warn] [pid 11104:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:50:42.480392 2022] [mpm_winnt:notice] [pid 11104:tid 620] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 11:50:42.480392 2022] [mpm_winnt:notice] [pid 11104:tid 620] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 11:50:42.480392 2022] [core:notice] [pid 11104:tid 620] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 11:50:42.483878 2022] [mpm_winnt:notice] [pid 11104:tid 620] AH00418: Parent: Created child process 5032
+[Wed Oct 12 11:50:43.423378 2022] [ssl:warn] [pid 5032:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:50:43.424378 2022] [ssl:warn] [pid 5032:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:50:43.574474 2022] [ssl:warn] [pid 5032:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:50:43.574922 2022] [ssl:warn] [pid 5032:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:50:43.574922 2022] [ssl:warn] [pid 5032:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:50:43.611879 2022] [mpm_winnt:notice] [pid 5032:tid 620] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 11:53:10.934905 2022] [mpm_winnt:crit] [pid 5032:tid 620] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 11:53:15.826726 2022] [ssl:warn] [pid 13168:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:53:15.827725 2022] [ssl:warn] [pid 13168:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:53:15.863263 2022] [core:warn] [pid 13168:tid 608] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 11:53:15.963221 2022] [ssl:warn] [pid 13168:tid 608] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:53:15.963720 2022] [ssl:warn] [pid 13168:tid 608] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:53:15.963720 2022] [ssl:warn] [pid 13168:tid 608] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:53:16.003211 2022] [mpm_winnt:notice] [pid 13168:tid 608] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 11:53:16.003211 2022] [mpm_winnt:notice] [pid 13168:tid 608] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 11:53:16.003211 2022] [core:notice] [pid 13168:tid 608] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 11:53:16.007219 2022] [mpm_winnt:notice] [pid 13168:tid 608] AH00418: Parent: Created child process 3220
+[Wed Oct 12 11:53:16.963685 2022] [ssl:warn] [pid 3220:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:53:16.964682 2022] [ssl:warn] [pid 3220:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:53:17.098680 2022] [ssl:warn] [pid 3220:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 11:53:17.099180 2022] [ssl:warn] [pid 3220:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 11:53:17.099180 2022] [ssl:warn] [pid 3220:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 11:53:17.135682 2022] [mpm_winnt:notice] [pid 3220:tid 620] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 12:31:37.683382 2022] [:error] [pid 3220:tid 1276] [client ::1:53603] PHP Parse error:  syntax error, unexpected 'echo' (T_ECHO) in C:\\UwAmp\\www\\index.php on line 29
+[Wed Oct 12 12:31:58.173782 2022] [:error] [pid 3220:tid 1276] [client ::1:53606] PHP Parse error:  syntax error, unexpected 'echo' (T_ECHO) in C:\\UwAmp\\www\\index.php on line 29
+[Wed Oct 12 12:32:09.423148 2022] [:error] [pid 3220:tid 1276] [client ::1:53609] PHP Notice:  Undefined variable: dbcon in C:\\UwAmp\\www\\index.php on line 27
+[Wed Oct 12 12:32:09.423148 2022] [:error] [pid 3220:tid 1276] [client ::1:53609] PHP Stack trace:
+[Wed Oct 12 12:32:09.423148 2022] [:error] [pid 3220:tid 1276] [client ::1:53609] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 12:32:09.423647 2022] [:error] [pid 3220:tid 1276] [client ::1:53609] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in C:\\UwAmp\\www\\index.php on line 27
+[Wed Oct 12 12:32:09.423647 2022] [:error] [pid 3220:tid 1276] [client ::1:53609] PHP Stack trace:
+[Wed Oct 12 12:32:09.423647 2022] [:error] [pid 3220:tid 1276] [client ::1:53609] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 12:32:09.423647 2022] [:error] [pid 3220:tid 1276] [client ::1:53609] PHP   2. mysqli_query() C:\\UwAmp\\www\\index.php:27
+[Wed Oct 12 12:59:07.574786 2022] [:error] [pid 3220:tid 1276] [client ::1:63241] PHP Parse error:  syntax error, unexpected 'echo' (T_ECHO) in C:\\UwAmp\\www\\index.php on line 29
+[Wed Oct 12 13:00:16.667352 2022] [:error] [pid 3220:tid 1276] [client ::1:63247] PHP Notice:  Undefined variable: dbcon in C:\\UwAmp\\www\\index.php on line 27
+[Wed Oct 12 13:00:16.667352 2022] [:error] [pid 3220:tid 1276] [client ::1:63247] PHP Stack trace:
+[Wed Oct 12 13:00:16.667352 2022] [:error] [pid 3220:tid 1276] [client ::1:63247] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:00:16.667352 2022] [:error] [pid 3220:tid 1276] [client ::1:63247] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in C:\\UwAmp\\www\\index.php on line 27
+[Wed Oct 12 13:00:16.667352 2022] [:error] [pid 3220:tid 1276] [client ::1:63247] PHP Stack trace:
+[Wed Oct 12 13:00:16.667352 2022] [:error] [pid 3220:tid 1276] [client ::1:63247] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:00:16.667352 2022] [:error] [pid 3220:tid 1276] [client ::1:63247] PHP   2. mysqli_query() C:\\UwAmp\\www\\index.php:27
+[Wed Oct 12 13:05:18.826255 2022] [:error] [pid 3220:tid 1276] [client ::1:63286] PHP Parse error:  syntax error, unexpected 'DEFINE' (T_STRING) in C:\\UwAmp\\www\\index.php on line 23
+[Wed Oct 12 13:21:59.940864 2022] [:error] [pid 3220:tid 1276] [client ::1:63408] PHP Notice:  Undefined variable: sqldata in C:\\UwAmp\\www\\index.php on line 39
+[Wed Oct 12 13:21:59.940864 2022] [:error] [pid 3220:tid 1276] [client ::1:63408] PHP Stack trace:
+[Wed Oct 12 13:21:59.940864 2022] [:error] [pid 3220:tid 1276] [client ::1:63408] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:21:59.940864 2022] [:error] [pid 3220:tid 1276] [client ::1:63408] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in C:\\UwAmp\\www\\index.php on line 39
+[Wed Oct 12 13:21:59.940864 2022] [:error] [pid 3220:tid 1276] [client ::1:63408] PHP Stack trace:
+[Wed Oct 12 13:21:59.940864 2022] [:error] [pid 3220:tid 1276] [client ::1:63408] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:21:59.940864 2022] [:error] [pid 3220:tid 1276] [client ::1:63408] PHP   2. mysqli_fetch_array() C:\\UwAmp\\www\\index.php:39
+[Wed Oct 12 13:22:30.387544 2022] [:error] [pid 3220:tid 1276] [client ::1:63414] PHP Parse error:  syntax error, unexpected '}', expecting ',' or ';' in C:\\UwAmp\\www\\index.php on line 45
+[Wed Oct 12 13:22:47.549897 2022] [:error] [pid 3220:tid 1276] [client ::1:63418] PHP Notice:  Undefined variable: sqldata in C:\\UwAmp\\www\\index.php on line 39
+[Wed Oct 12 13:22:47.549897 2022] [:error] [pid 3220:tid 1276] [client ::1:63418] PHP Stack trace:
+[Wed Oct 12 13:22:47.550368 2022] [:error] [pid 3220:tid 1276] [client ::1:63418] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:22:47.550368 2022] [:error] [pid 3220:tid 1276] [client ::1:63418] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in C:\\UwAmp\\www\\index.php on line 39
+[Wed Oct 12 13:22:47.550368 2022] [:error] [pid 3220:tid 1276] [client ::1:63418] PHP Stack trace:
+[Wed Oct 12 13:22:47.550368 2022] [:error] [pid 3220:tid 1276] [client ::1:63418] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:22:47.550368 2022] [:error] [pid 3220:tid 1276] [client ::1:63418] PHP   2. mysqli_fetch_array() C:\\UwAmp\\www\\index.php:39
+[Wed Oct 12 13:25:20.868345 2022] [ssl:warn] [pid 22852:tid 628] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 13:25:20.869325 2022] [ssl:warn] [pid 22852:tid 628] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 13:25:20.905325 2022] [core:warn] [pid 22852:tid 628] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 13:25:20.997825 2022] [ssl:warn] [pid 22852:tid 628] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 13:25:20.998346 2022] [ssl:warn] [pid 22852:tid 628] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 13:25:20.998346 2022] [ssl:warn] [pid 22852:tid 628] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 13:25:21.585432 2022] [mpm_winnt:notice] [pid 22852:tid 628] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 13:25:21.585932 2022] [mpm_winnt:notice] [pid 22852:tid 628] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 13:25:21.585932 2022] [core:notice] [pid 22852:tid 628] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 13:25:21.588934 2022] [mpm_winnt:notice] [pid 22852:tid 628] AH00418: Parent: Created child process 16588
+[Wed Oct 12 13:25:22.511976 2022] [ssl:warn] [pid 16588:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 13:25:22.512476 2022] [ssl:warn] [pid 16588:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 13:25:22.632480 2022] [ssl:warn] [pid 16588:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 13:25:22.632980 2022] [ssl:warn] [pid 16588:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 13:25:22.632980 2022] [ssl:warn] [pid 16588:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 13:25:22.668339 2022] [mpm_winnt:notice] [pid 16588:tid 620] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 12 13:25:37.158074 2022] [:error] [pid 16588:tid 1320] [client ::1:63440] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in C:\\UwAmp\\www\\index.php on line 39
+[Wed Oct 12 13:25:37.158074 2022] [:error] [pid 16588:tid 1320] [client ::1:63440] PHP Stack trace:
+[Wed Oct 12 13:25:37.158074 2022] [:error] [pid 16588:tid 1320] [client ::1:63440] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:25:37.158609 2022] [:error] [pid 16588:tid 1320] [client ::1:63440] PHP   2. mysqli_fetch_array() C:\\UwAmp\\www\\index.php:39
+[Wed Oct 12 13:26:46.758946 2022] [:error] [pid 16588:tid 1320] [client ::1:63451] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in C:\\UwAmp\\www\\index.php on line 39
+[Wed Oct 12 13:26:46.758946 2022] [:error] [pid 16588:tid 1320] [client ::1:63451] PHP Stack trace:
+[Wed Oct 12 13:26:46.758946 2022] [:error] [pid 16588:tid 1320] [client ::1:63451] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:26:46.758946 2022] [:error] [pid 16588:tid 1320] [client ::1:63451] PHP   2. mysqli_fetch_array() C:\\UwAmp\\www\\index.php:39
+[Wed Oct 12 13:30:20.279053 2022] [:error] [pid 16588:tid 1312] [client ::1:63476] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, object given in C:\\UwAmp\\www\\index.php on line 26
+[Wed Oct 12 13:30:20.279053 2022] [:error] [pid 16588:tid 1312] [client ::1:63476] PHP Stack trace:
+[Wed Oct 12 13:30:20.279053 2022] [:error] [pid 16588:tid 1312] [client ::1:63476] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:30:20.279053 2022] [:error] [pid 16588:tid 1312] [client ::1:63476] PHP   2. mysqli_fetch_array() C:\\UwAmp\\www\\index.php:26
+[Wed Oct 12 13:30:20.279053 2022] [:error] [pid 16588:tid 1312] [client ::1:63476] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in C:\\UwAmp\\www\\index.php on line 41
+[Wed Oct 12 13:30:20.279053 2022] [:error] [pid 16588:tid 1312] [client ::1:63476] PHP Stack trace:
+[Wed Oct 12 13:30:20.279053 2022] [:error] [pid 16588:tid 1312] [client ::1:63476] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:30:20.279053 2022] [:error] [pid 16588:tid 1312] [client ::1:63476] PHP   2. mysqli_fetch_array() C:\\UwAmp\\www\\index.php:41
+[Wed Oct 12 13:35:01.413941 2022] [:error] [pid 16588:tid 1312] [client ::1:63515] PHP Fatal error:  Call to a member function query() on null in C:\\UwAmp\\www\\index.php on line 27
+[Wed Oct 12 13:35:01.413941 2022] [:error] [pid 16588:tid 1312] [client ::1:63515] PHP Stack trace:
+[Wed Oct 12 13:35:01.413941 2022] [:error] [pid 16588:tid 1312] [client ::1:63515] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:42:19.021770 2022] [:error] [pid 16588:tid 1312] [client ::1:63557] PHP Fatal error:  Call to a member function close() on null in C:\\UwAmp\\www\\index.php on line 50
+[Wed Oct 12 13:42:19.021770 2022] [:error] [pid 16588:tid 1312] [client ::1:63557] PHP Stack trace:
+[Wed Oct 12 13:42:19.021770 2022] [:error] [pid 16588:tid 1312] [client ::1:63557] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:42:26.591042 2022] [:error] [pid 16588:tid 1312] [client ::1:63559] PHP Fatal error:  Call to a member function close() on null in C:\\UwAmp\\www\\index.php on line 50
+[Wed Oct 12 13:42:26.591042 2022] [:error] [pid 16588:tid 1312] [client ::1:63559] PHP Stack trace:
+[Wed Oct 12 13:42:26.591042 2022] [:error] [pid 16588:tid 1312] [client ::1:63559] PHP   1. {main}() C:\\UwAmp\\www\\index.php:0
+[Wed Oct 12 13:48:30.869331 2022] [mpm_winnt:crit] [pid 16588:tid 620] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 12 13:48:34.465013 2022] [ssl:warn] [pid 11960:tid 612] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 13:48:34.466044 2022] [ssl:warn] [pid 11960:tid 612] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 13:48:34.501519 2022] [core:warn] [pid 11960:tid 612] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 12 13:48:34.618979 2022] [ssl:warn] [pid 11960:tid 612] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 13:48:34.619480 2022] [ssl:warn] [pid 11960:tid 612] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 13:48:34.619981 2022] [ssl:warn] [pid 11960:tid 612] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 13:48:35.246970 2022] [mpm_winnt:notice] [pid 11960:tid 612] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 12 13:48:35.246970 2022] [mpm_winnt:notice] [pid 11960:tid 612] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 12 13:48:35.246970 2022] [core:notice] [pid 11960:tid 612] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 12 13:48:35.250480 2022] [mpm_winnt:notice] [pid 11960:tid 612] AH00418: Parent: Created child process 11128
+[Wed Oct 12 13:48:36.252483 2022] [ssl:warn] [pid 11128:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 13:48:36.253479 2022] [ssl:warn] [pid 11128:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 13:48:36.405516 2022] [ssl:warn] [pid 11128:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 12 13:48:36.406519 2022] [ssl:warn] [pid 11128:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 12 13:48:36.406519 2022] [ssl:warn] [pid 11128:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 12 13:48:36.444515 2022] [mpm_winnt:notice] [pid 11128:tid 620] AH00354: Child: Starting 64 worker threads.
+[Mon Oct 17 11:44:18.898039 2022] [ssl:warn] [pid 3324:tid 600] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 11:44:18.899043 2022] [ssl:warn] [pid 3324:tid 600] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 11:44:18.932993 2022] [core:warn] [pid 3324:tid 600] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Oct 17 11:44:19.026992 2022] [ssl:warn] [pid 3324:tid 600] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Mon Oct 17 11:44:19.027493 2022] [ssl:warn] [pid 3324:tid 600] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 11:44:19.027493 2022] [ssl:warn] [pid 3324:tid 600] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 11:44:19.624691 2022] [mpm_winnt:notice] [pid 3324:tid 600] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Mon Oct 17 11:44:19.624691 2022] [mpm_winnt:notice] [pid 3324:tid 600] AH00456: Server built: Jan 28 2016 09:58:25
+[Mon Oct 17 11:44:19.624691 2022] [core:notice] [pid 3324:tid 600] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Mon Oct 17 11:44:19.628180 2022] [mpm_winnt:notice] [pid 3324:tid 600] AH00418: Parent: Created child process 18456
+[Mon Oct 17 11:44:20.464226 2022] [ssl:warn] [pid 18456:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 11:44:20.464692 2022] [ssl:warn] [pid 18456:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 11:44:20.593680 2022] [ssl:warn] [pid 18456:tid 620] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Mon Oct 17 11:44:20.594180 2022] [ssl:warn] [pid 18456:tid 620] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 11:44:20.594180 2022] [ssl:warn] [pid 18456:tid 620] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 11:44:20.624728 2022] [mpm_winnt:notice] [pid 18456:tid 620] AH00354: Child: Starting 64 worker threads.
+[Mon Oct 17 11:44:52.368550 2022] [mpm_winnt:crit] [pid 18456:tid 620] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Mon Oct 17 12:06:17.529972 2022] [ssl:warn] [pid 7864:tid 612] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 12:06:17.530971 2022] [ssl:warn] [pid 7864:tid 612] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 12:06:17.563971 2022] [core:warn] [pid 7864:tid 612] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Oct 17 12:06:17.645470 2022] [ssl:warn] [pid 7864:tid 612] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Mon Oct 17 12:06:17.645972 2022] [ssl:warn] [pid 7864:tid 612] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 12:06:17.645972 2022] [ssl:warn] [pid 7864:tid 612] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 12:06:18.157971 2022] [mpm_winnt:notice] [pid 7864:tid 612] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Mon Oct 17 12:06:18.157971 2022] [mpm_winnt:notice] [pid 7864:tid 612] AH00456: Server built: Jan 28 2016 09:58:25
+[Mon Oct 17 12:06:18.157971 2022] [core:notice] [pid 7864:tid 612] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Mon Oct 17 12:06:18.160980 2022] [mpm_winnt:notice] [pid 7864:tid 612] AH00418: Parent: Created child process 3356
+[Mon Oct 17 12:06:18.986470 2022] [ssl:warn] [pid 3356:tid 628] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 12:06:18.986971 2022] [ssl:warn] [pid 3356:tid 628] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 12:06:19.092971 2022] [ssl:warn] [pid 3356:tid 628] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Mon Oct 17 12:06:19.093471 2022] [ssl:warn] [pid 3356:tid 628] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 12:06:19.093971 2022] [ssl:warn] [pid 3356:tid 628] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 12:06:19.122970 2022] [mpm_winnt:notice] [pid 3356:tid 628] AH00354: Child: Starting 64 worker threads.
+[Mon Oct 17 14:14:41.381115 2022] [:error] [pid 3356:tid 1296] [client ::1:56957] script 'C:/UwAmp/www/logs.php' not found or unable to stat, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 14:15:21.295630 2022] [ssl:warn] [pid 16060:tid 616] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 14:15:21.296623 2022] [ssl:warn] [pid 16060:tid 616] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 14:15:21.326623 2022] [core:warn] [pid 16060:tid 616] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Oct 17 14:15:21.406668 2022] [ssl:warn] [pid 16060:tid 616] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Mon Oct 17 14:15:21.407168 2022] [ssl:warn] [pid 16060:tid 616] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 14:15:21.407168 2022] [ssl:warn] [pid 16060:tid 616] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 14:15:21.862623 2022] [mpm_winnt:notice] [pid 16060:tid 616] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Mon Oct 17 14:15:21.862623 2022] [mpm_winnt:notice] [pid 16060:tid 616] AH00456: Server built: Jan 28 2016 09:58:25
+[Mon Oct 17 14:15:21.862623 2022] [core:notice] [pid 16060:tid 616] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Mon Oct 17 14:15:21.865123 2022] [mpm_winnt:notice] [pid 16060:tid 616] AH00418: Parent: Created child process 12796
+[Mon Oct 17 14:15:22.639208 2022] [ssl:warn] [pid 12796:tid 536] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 14:15:22.640135 2022] [ssl:warn] [pid 12796:tid 536] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 14:15:22.737122 2022] [ssl:warn] [pid 12796:tid 536] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Mon Oct 17 14:15:22.737623 2022] [ssl:warn] [pid 12796:tid 536] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Oct 17 14:15:22.738123 2022] [ssl:warn] [pid 12796:tid 536] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Oct 17 14:15:22.766708 2022] [mpm_winnt:notice] [pid 12796:tid 536] AH00354: Child: Starting 64 worker threads.
+[Mon Oct 17 14:15:23.706561 2022] [:error] [pid 12796:tid 1328] [client ::1:56963] script 'C:/UwAmp/www/logs.php' not found or unable to stat, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 14:15:52.196595 2022] [:error] [pid 12796:tid 1328] [client ::1:56967] script 'C:/UwAmp/www/index.php' not found or unable to stat, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 14:49:07.707609 2022] [:error] [pid 12796:tid 1316] [client ::1:64423] script 'C:/UwAmp/www/logs.php' not found or unable to stat, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 14:49:33.093726 2022] [:error] [pid 12796:tid 1316] [client ::1:64426] script 'C:/UwAmp/www/logs.php' not found or unable to stat, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 14:49:37.389965 2022] [:error] [pid 12796:tid 1316] [client ::1:64426] script 'C:/UwAmp/www/logs.php' not found or unable to stat, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 14:49:47.500698 2022] [:error] [pid 12796:tid 1316] [client ::1:64429] script 'C:/UwAmp/www/logs.php' not found or unable to stat, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 14:49:50.149123 2022] [:error] [pid 12796:tid 1316] [client ::1:64429] script 'C:/UwAmp/www/logs.php' not found or unable to stat, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:19.279834 2022] [:error] [pid 12796:tid 1316] [client ::1:60558] PHP Warning:  include(header.php): failed to open stream: No such file or directory in C:\\UwAmp\\www\\finder-hub\\index.php on line 5, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:19.279834 2022] [:error] [pid 12796:tid 1316] [client ::1:60558] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:19.279834 2022] [:error] [pid 12796:tid 1316] [client ::1:60558] PHP   1. {main}() C:\\UwAmp\\www\\finder-hub\\index.php:0, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:19.280841 2022] [:error] [pid 12796:tid 1316] [client ::1:60558] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.;C:\\php\\pear') in C:\\UwAmp\\www\\finder-hub\\index.php on line 5, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:19.280841 2022] [:error] [pid 12796:tid 1316] [client ::1:60558] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:19.280841 2022] [:error] [pid 12796:tid 1316] [client ::1:60558] PHP   1. {main}() C:\\UwAmp\\www\\finder-hub\\index.php:0, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:46.358645 2022] [:error] [pid 12796:tid 1316] [client ::1:56813] PHP Warning:  include(/finder/header.php): failed to open stream: No such file or directory in C:\\UwAmp\\www\\finder-hub\\index.php on line 5, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:46.358645 2022] [:error] [pid 12796:tid 1316] [client ::1:56813] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:46.358645 2022] [:error] [pid 12796:tid 1316] [client ::1:56813] PHP   1. {main}() C:\\UwAmp\\www\\finder-hub\\index.php:0, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:46.359227 2022] [:error] [pid 12796:tid 1316] [client ::1:56813] PHP Warning:  include(): Failed opening '/finder/header.php' for inclusion (include_path='.;C:\\php\\pear') in C:\\UwAmp\\www\\finder-hub\\index.php on line 5, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:46.359227 2022] [:error] [pid 12796:tid 1316] [client ::1:56813] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:46.359227 2022] [:error] [pid 12796:tid 1316] [client ::1:56813] PHP   1. {main}() C:\\UwAmp\\www\\finder-hub\\index.php:0, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:56.689511 2022] [:error] [pid 12796:tid 1316] [client ::1:56815] PHP Warning:  include(/finder/header.html): failed to open stream: No such file or directory in C:\\UwAmp\\www\\finder-hub\\index.php on line 5, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:56.689511 2022] [:error] [pid 12796:tid 1316] [client ::1:56815] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:56.689511 2022] [:error] [pid 12796:tid 1316] [client ::1:56815] PHP   1. {main}() C:\\UwAmp\\www\\finder-hub\\index.php:0, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:56.689511 2022] [:error] [pid 12796:tid 1316] [client ::1:56815] PHP Warning:  include(): Failed opening '/finder/header.html' for inclusion (include_path='.;C:\\php\\pear') in C:\\UwAmp\\www\\finder-hub\\index.php on line 5, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:56.689511 2022] [:error] [pid 12796:tid 1316] [client ::1:56815] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:05:56.689511 2022] [:error] [pid 12796:tid 1316] [client ::1:56815] PHP   1. {main}() C:\\UwAmp\\www\\finder-hub\\index.php:0, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:09:21.007543 2022] [:error] [pid 12796:tid 1316] [client ::1:54226] PHP Warning:  include(/finder-hub/header.html): failed to open stream: No such file or directory in C:\\UwAmp\\www\\finder-hub\\index.php on line 4, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:09:21.008536 2022] [:error] [pid 12796:tid 1316] [client ::1:54226] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:09:21.009046 2022] [:error] [pid 12796:tid 1316] [client ::1:54226] PHP   1. {main}() C:\\UwAmp\\www\\finder-hub\\index.php:0, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:09:21.009046 2022] [:error] [pid 12796:tid 1316] [client ::1:54226] PHP Warning:  include(): Failed opening '/finder-hub/header.html' for inclusion (include_path='.;C:\\php\\pear') in C:\\UwAmp\\www\\finder-hub\\index.php on line 4, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:09:21.009046 2022] [:error] [pid 12796:tid 1316] [client ::1:54226] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Oct 17 15:09:21.009046 2022] [:error] [pid 12796:tid 1316] [client ::1:54226] PHP   1. {main}() C:\\UwAmp\\www\\finder-hub\\index.php:0, referer: http://localhost/finder-hub/index.php
+[Tue Oct 18 09:11:19.748380 2022] [ssl:warn] [pid 22080:tid 684] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Oct 18 09:11:19.749881 2022] [ssl:warn] [pid 22080:tid 684] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Oct 18 09:11:19.793869 2022] [core:warn] [pid 22080:tid 684] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Oct 18 09:11:19.928411 2022] [ssl:warn] [pid 22080:tid 684] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Tue Oct 18 09:11:19.929420 2022] [ssl:warn] [pid 22080:tid 684] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Oct 18 09:11:19.929420 2022] [ssl:warn] [pid 22080:tid 684] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Oct 18 09:11:20.530870 2022] [mpm_winnt:notice] [pid 22080:tid 684] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Tue Oct 18 09:11:20.531370 2022] [mpm_winnt:notice] [pid 22080:tid 684] AH00456: Server built: Jan 28 2016 09:58:25
+[Tue Oct 18 09:11:20.531370 2022] [core:notice] [pid 22080:tid 684] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Tue Oct 18 09:11:20.534870 2022] [mpm_winnt:notice] [pid 22080:tid 684] AH00418: Parent: Created child process 19496
+[Tue Oct 18 09:11:21.505370 2022] [ssl:warn] [pid 19496:tid 624] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Oct 18 09:11:21.505879 2022] [ssl:warn] [pid 19496:tid 624] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Oct 18 09:11:21.649447 2022] [ssl:warn] [pid 19496:tid 624] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Tue Oct 18 09:11:21.649947 2022] [ssl:warn] [pid 19496:tid 624] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Oct 18 09:11:21.649947 2022] [ssl:warn] [pid 19496:tid 624] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Oct 18 09:11:21.686370 2022] [mpm_winnt:notice] [pid 19496:tid 624] AH00354: Child: Starting 64 worker threads.
+[Tue Oct 18 15:43:46.281845 2022] [:error] [pid 19496:tid 1304] [client ::1:50846] PHP Parse error:  syntax error, unexpected end of file in C:\\UwAmp\\www\\finder-hub\\index.php on line 70, referer: http://localhost/finder-hub/logs.php
+[Wed Oct 19 09:01:53.516263 2022] [ssl:warn] [pid 8384:tid 560] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 09:01:53.517767 2022] [ssl:warn] [pid 8384:tid 560] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 09:01:53.562766 2022] [core:warn] [pid 8384:tid 560] AH00098: pid file C:/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 19 09:01:53.679763 2022] [ssl:warn] [pid 8384:tid 560] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 19 09:01:53.680263 2022] [ssl:warn] [pid 8384:tid 560] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 09:01:53.680263 2022] [ssl:warn] [pid 8384:tid 560] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 09:01:54.464266 2022] [mpm_winnt:notice] [pid 8384:tid 560] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 19 09:01:54.464266 2022] [mpm_winnt:notice] [pid 8384:tid 560] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 19 09:01:54.464266 2022] [core:notice] [pid 8384:tid 560] AH00094: Command line: 'C:\\UwAmp\\bin\\apache\\bin\\httpd.exe -d C:/UwAmp/bin/apache -f C:\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 19 09:01:54.469263 2022] [mpm_winnt:notice] [pid 8384:tid 560] AH00418: Parent: Created child process 15296
+[Wed Oct 19 09:01:55.608765 2022] [ssl:warn] [pid 15296:tid 628] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 09:01:55.609265 2022] [ssl:warn] [pid 15296:tid 628] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 09:01:55.776264 2022] [ssl:warn] [pid 15296:tid 628] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 19 09:01:55.777265 2022] [ssl:warn] [pid 15296:tid 628] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 09:01:55.777265 2022] [ssl:warn] [pid 15296:tid 628] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 09:01:55.830271 2022] [mpm_winnt:notice] [pid 15296:tid 628] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 19 09:02:43.378263 2022] [mpm_winnt:crit] [pid 15296:tid 628] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Oct 19 09:17:26.717139 2022] [ssl:warn] [pid 4356:tid 644] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 09:17:26.719152 2022] [ssl:warn] [pid 4356:tid 644] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 09:17:26.789153 2022] [core:warn] [pid 4356:tid 644] AH00098: pid file D:/GitHubProjects/finder-hub/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 19 09:17:27.013639 2022] [ssl:warn] [pid 4356:tid 644] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 19 09:17:27.016641 2022] [ssl:warn] [pid 4356:tid 644] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 09:17:27.016641 2022] [ssl:warn] [pid 4356:tid 644] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 09:17:27.246208 2022] [mpm_winnt:notice] [pid 4356:tid 644] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 19 09:17:27.246208 2022] [mpm_winnt:notice] [pid 4356:tid 644] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 19 09:17:27.246208 2022] [core:notice] [pid 4356:tid 644] AH00094: Command line: 'D:\\GitHubProjects\\finder-hub\\UwAmp\\bin\\apache\\bin\\httpd.exe -d D:/GitHubProjects/finder-hub/UwAmp/bin/apache -f D:\\GitHubProjects\\finder-hub\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 19 09:17:27.258684 2022] [mpm_winnt:notice] [pid 4356:tid 644] AH00418: Parent: Created child process 4988
+[Wed Oct 19 09:17:28.509140 2022] [ssl:warn] [pid 4988:tid 660] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 09:17:28.509639 2022] [ssl:warn] [pid 4988:tid 660] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 09:17:28.695183 2022] [ssl:warn] [pid 4988:tid 660] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 19 09:17:28.696182 2022] [ssl:warn] [pid 4988:tid 660] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 09:17:28.696182 2022] [ssl:warn] [pid 4988:tid 660] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 09:17:28.752182 2022] [mpm_winnt:notice] [pid 4988:tid 660] AH00354: Child: Starting 64 worker threads.
+[Wed Oct 19 10:45:16.817086 2022] [ssl:warn] [pid 19796:tid 616] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 10:45:16.819093 2022] [ssl:warn] [pid 19796:tid 616] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 10:45:16.869080 2022] [core:warn] [pid 19796:tid 616] AH00098: pid file D:/GitHubProjects/finder-hub/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Oct 19 10:45:16.968592 2022] [ssl:warn] [pid 19796:tid 616] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Wed Oct 19 10:45:16.969091 2022] [ssl:warn] [pid 19796:tid 616] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 10:45:16.969091 2022] [ssl:warn] [pid 19796:tid 616] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Oct 19 10:45:17.019617 2022] [mpm_winnt:notice] [pid 19796:tid 616] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Wed Oct 19 10:45:17.019617 2022] [mpm_winnt:notice] [pid 19796:tid 616] AH00456: Server built: Jan 28 2016 09:58:25
+[Wed Oct 19 10:45:17.019617 2022] [core:notice] [pid 19796:tid 616] AH00094: Command line: 'D:\\GitHubProjects\\finder-hub\\UwAmp\\bin\\apache\\bin\\httpd.exe -d D:/GitHubProjects/finder-hub/UwAmp/bin/apache -f D:\\GitHubProjects\\finder-hub\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Wed Oct 19 10:45:17.023045 2022] [mpm_winnt:notice] [pid 19796:tid 616] AH00418: Parent: Created child process 4792
+[Wed Oct 19 10:45:18.065033 2022] [ssl:warn] [pid 4792:tid 632] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Wed Oct 19 10:45:18.066033 2022] [ssl:warn] [pid 4792:tid 632] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
