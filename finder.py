@@ -70,6 +70,7 @@ while 1:
         ):
         if (parts[1]!=Alarm):
             Alarm = parts[1]
+            print(parts[1].split('='))
         if (parts[2]!=Failure):
             Failure = parts[2]
         if (parts[3]!=TestButton):
@@ -93,6 +94,7 @@ while 1:
             print("Reset")
             Fire = False
             Malfunction = False
+        """"
         mycursor = mydb.cursor()
         sql = "INSERT INTO changelogger (TimeOccured, AlarmS, FailureS, TestButtonS, SignalStr, Counter, Version, PaneleData, Identity, Active, Fire, Malfunction) VALUES (now(), %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)"
         val = ( Alarm, Failure, TestButton, SignalStr, parts[5], VersionP, PaneleData, Identity, Active, Fire, Malfunction)
@@ -103,5 +105,6 @@ while 1:
         mycursor.execute(sql, val)
         mydb.commit()
         print(mycursor.rowcount, "record inserted.",data)
+        """
 s.close()
 
