@@ -18,7 +18,7 @@ Failure=""
 TestButton=""
 SignalStr=""
 VersionP = ""
-PaneleData = "P="
+PaneleData = ""
 Identity= ""
 
 #Enhanced with socket data
@@ -44,10 +44,10 @@ while 1:
         if Active:
             Alarm, Failure, TestButton, SignalStr, Counter, VersionP, PaneleData = None
             sql = "INSERT INTO changelogger (TimeOccured, AlarmS, FailureS, TestButtonS, SignalStr, Counter, Version, PaneleData, Identity, Active, Fire, Malfunction) VALUES (now(), %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)"
-            val = (Alarm, Failure, TestButton, SignalStr, None, Counter, VersionP, PaneleData, Identity, False, False, False)
+            val = ( Alarm, Failure, TestButton, SignalStr, None, VersionP, PaneleData, Identity, Active, Fire, Malfunction)
             mycursor.execute(sql, val)
             mydb.commit()
-            print(mycursor.rowcount, "record inserted.",data)
+            print("Socket timeout record inserted.",data)
         Active = False
         continue
     except OSError:
@@ -57,54 +57,53 @@ while 1:
 
     #data = logs[-1]
 
-    print(data)
+    #print(data)
     parts = data.split('#')
-    print(parts)
-    if (parts[1]!=Alarm or 
-        parts[2]!=Failure or
-        parts[3]!=TestButton or
-        parts[4]!=SignalStr or
-        parts[6]!=VersionP or
-        parts[7]!=PaneleData or
-        parts[8]!=Identity
+    #print(parts)
+    if (parts[1][2:]!=Alarm or 
+        parts[2][2:]!=Failure or
+        parts[3][2:]!=TestButton or
+        parts[4][2:]!=SignalStr or
+        parts[6][2:]!=VersionP or
+        parts[7][2:]!=PaneleData or
+        parts[8][2:]!=Identity
         ):
         if (parts[1]!=Alarm):
-            Alarm = parts[1]
-            print(parts[1].split('='))
+            Alarm = parts[1][2:]
         if (parts[2]!=Failure):
-            Failure = parts[2]
+            Failure = parts[2][2:]
         if (parts[3]!=TestButton):
-            TestButton = parts[3]
+            TestButton = parts[3][2:]
         if (parts[4]!=SignalStr):
-            SignalStr = parts[4]
+            SignalStr = parts[4][2:]
         if (parts[6]!=VersionP):
-            VersionP = parts[6]
+            VersionP = parts[6][2:]
         if (parts[7]!=PaneleData):
-            PaneleData = parts[7]
+            PaneleData = parts[7][2:]
         if (parts[8]!=Identity):
-            Identity = parts[8]
+            Identity = parts[8][2:]
         #check for fire or malf
-        if(Alarm!="A=A" or ("Yangın" in PaneleData)):
+        if(Alarm!="A" or ("Yangın" in PaneleData)):
             print("Yangın")
             Fire = True
-        if(Failure!="F=A" or ("Arıza" in PaneleData) or ("Batarya" in PaneleData)):
+        if(Failure!="A" or ("Arıza" in PaneleData) or ("Batarya" in PaneleData)):
             print("Arıza")
             Malfunction = True
         if("Reset" in PaneleData):
             print("Reset")
             Fire = False
             Malfunction = False
-        """"
+        
         mycursor = mydb.cursor()
         sql = "INSERT INTO changelogger (TimeOccured, AlarmS, FailureS, TestButtonS, SignalStr, Counter, Version, PaneleData, Identity, Active, Fire, Malfunction) VALUES (now(), %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)"
-        val = ( Alarm, Failure, TestButton, SignalStr, parts[5], VersionP, PaneleData, Identity, Active, Fire, Malfunction)
+        val = ( Alarm, Failure, TestButton, SignalStr, parts[5][2:], VersionP, PaneleData, Identity, Active, Fire, Malfunction)
         for valtoencode in val:
             #print(type(valtoencode))
             if type(valtoencode) == str:
                 valtoencode = valtoencode.encode("utf-8")
         mycursor.execute(sql, val)
         mydb.commit()
-        print(mycursor.rowcount, "record inserted.",data)
-        """
+        print(mycursor.rowcount, "record inserted.",val)
+        
 s.close()
 
