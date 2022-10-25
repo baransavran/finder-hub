@@ -1,5 +1,6 @@
 <?php include('header.html'); ?>
 <?php include('navigation.html'); ?>
+<?php include('mysql_connect.php'); ?>
 
 <body id="logs-body">
 	<div class="container-fluid p-0">
@@ -7,11 +8,6 @@
 		<h2>Data Log</h2>
 
 		<?php
-		$mysqli = new mysqli("localhost", "root", "root", "finder");
-		if ($dbcon->connect_errno > 0) {
-			die("<b>DB Connection Error:</b> " . $dbcon->connect_error);
-		}
-
 		$sql = "SELECT * FROM changelogger";
 		$result = $mysqli->query($sql);
 
