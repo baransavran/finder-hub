@@ -1,6 +1,6 @@
-<?php include('header.html'); ?>
-<?php include('navigation.html'); ?>
-<?php include('mysql_connect.php'); ?>
+<?php include('inc_header.html'); ?>
+<?php include('inc_navigation.html'); ?>
+<?php include('inc_mysql_connect.php'); ?>
 
 <body id="logs-body">
 	<div class="container-fluid p-0">
@@ -65,4 +65,4 @@
 			}
 		</style>
 </body>
-<?php include('footer.html'); ?>
+<?php include('inc_footer.html'); ?>

@@ -1,6 +1,6 @@
-<?php include('header.html'); ?>
-<?php include('navigation.html'); ?>
-<?php include('mysql_connect.php'); ?>
+<?php include('inc_header.html'); ?>
+<?php include('inc_navigation.html'); ?>
+<?php include('inc_mysql_connect.php'); ?>
 
 <?php
 $page = $_SERVER['PHP_SELF'];
@@ -119,4 +119,4 @@ while ($row = mysqli_fetch_array($sqlStatus, MYSQLI_ASSOC)) {
 	}
 </style>
 
-<?php include('footer.html'); ?>
+<?php include('inc_footer.html'); ?>
