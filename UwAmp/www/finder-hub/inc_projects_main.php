@@ -24,7 +24,7 @@ print_r($options[0]['name'])
 
 ?>
     <div class="container-fluid p-0">
-        <div class="m-2">
+        <div class="m-2 shadow-sm">
             <select class="form-select form-select-lg mb-3" id="project-select" onchange="window.location = this.value">
                 <?php
                 foreach ($projectList as $project) {

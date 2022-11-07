@@ -3,11 +3,10 @@
 <?php include('inc_mysql_connect.php'); ?>
 
 <?php $currentPage = 'general' ?>
+<?php include('inc_projects_main.php'); ?>
 
 
 <body>
-    <?php include('inc_projects_main.php'); ?>
-
     <div class="card shadow" style="margin: 20px 1vw 10px 1vw">
         <ul class="list-group list-group-flush mt-2 mb-2">
             <li class="list-group-item">
@@ -37,7 +36,7 @@
         </ul>
     </div>
     <div class="card shadow" style="margin: 20px 1vw 10px 1vw">
-        <div class="card-header">Prime Persons</div>
+        <div class="card-header">Information</div>
         <ul class="list-group list-group-flush mt-2 mb-2">
             <li class="list-group-item">
                 <div class="row">

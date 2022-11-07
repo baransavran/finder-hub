@@ -1967,3 +1967,5 @@ Version: '5.7.11'  socket: ''  port: 3306  MySQL Community Server (GPL)
 2022-11-02T10:05:29.174392Z 0 [Note] Event Scheduler: Loaded 0 events
 2022-11-02T10:05:29.175389Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: ready for connections.
 Version: '5.7.11'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-11-02T12:06:36.431427Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 619781ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
+2022-11-02T13:55:47.655524Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 2995917ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
