@@ -1,5 +1,4 @@
-<?php include('inc_header.html'); ?>
-<?php include('inc_navigation.html'); ?>
+<?php include('inc_security.php'); ?>
 <?php include('inc_mysql_connect.php'); ?>
 
 <?php
@@ -17,6 +16,10 @@ while ($row = mysqli_fetch_array($sqlStatus, MYSQLI_ASSOC)) {
 	$records[] = $row;
 }
 ?>
+
+<?php include('inc_header.php'); ?>
+<?php include('inc_navigation.html'); ?>
+
 
 <body id="hub-body">
 	<div class="container-fluid bg-light">

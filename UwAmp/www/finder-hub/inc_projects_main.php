@@ -13,7 +13,6 @@ if (!$project_id) {
 
 echo "Project id:" . $project_id;
 
-//SELECT * FROM modem INNER JOIN facility ON facility.id = modem.facility_id WHERE facility.project_id = 1
 /*
 $options = array();
 while ($row = mysqli_fetch_array($sqlSetProject, MYSQLI_ASSOC)) {

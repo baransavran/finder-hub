@@ -1,4 +1,4 @@
-<?php include('inc_header.html'); ?>
+<?php include('inc_header.php'); ?>
 <?php include('inc_navigation.html'); ?>
 <?php include('inc_mysql_connect.php'); ?>
 

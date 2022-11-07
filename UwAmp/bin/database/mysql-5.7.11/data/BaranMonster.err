@@ -1969,3 +1969,44 @@ Version: '5.7.11'  socket: ''  port: 3306  MySQL Community Server (GPL)
 Version: '5.7.11'  socket: ''  port: 3306  MySQL Community Server (GPL)
 2022-11-02T12:06:36.431427Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 619781ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
 2022-11-02T13:55:47.655524Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 2995917ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
+2022-11-07T06:12:17.122898Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2022-11-07T06:12:17.123898Z 0 [Warning] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2022-11-07T06:12:17.123898Z 0 [Warning] 'NO_AUTO_CREATE_USER' sql mode was not set.
+2022-11-07T06:12:17.123898Z 0 [Warning] Insecure configuration for --secure-file-priv: Current value does not restrict location of generated files. Consider setting it to a valid, non-empty path.
+2022-11-07T06:12:17.124898Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe (mysqld 5.7.11) starting as process 17380 ...
+2022-11-07T06:12:17.192899Z 0 [ERROR] Can't open shared library 'D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\lib\plugin\keyring_file.dll' (errno: 126 Belirtilen modül bulunamadý.)
+2022-11-07T06:12:17.194904Z 0 [ERROR] Couldn't load plugin named 'keyring_file' with soname 'keyring_file.dll'.
+2022-11-07T06:12:17.202890Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-11-07T06:12:17.204383Z 0 [Note] InnoDB: Uses event mutexes
+2022-11-07T06:12:17.204883Z 0 [Note] InnoDB: Memory barrier is not used
+2022-11-07T06:12:17.205884Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2022-11-07T06:12:17.210883Z 0 [Note] InnoDB: Number of pools: 1
+2022-11-07T06:12:17.213398Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-11-07T06:12:17.311412Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-11-07T06:12:17.322882Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-11-07T06:12:17.429883Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-11-07T06:12:17.433397Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 6741730
+2022-11-07T06:12:17.434382Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 6741739
+2022-11-07T06:12:17.436384Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 6741739
+2022-11-07T06:12:17.437896Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-11-07T06:12:17.439397Z 0 [Note] InnoDB: Starting crash recovery.
+2022-11-07T06:12:18.393381Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-11-07T06:12:18.394383Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-11-07T06:12:18.395883Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-11-07T06:12:18.432395Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-11-07T06:12:18.441383Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-11-07T06:12:18.442900Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-11-07T06:12:18.444882Z 0 [Note] InnoDB: Waiting for purge to start
+2022-11-07T06:12:18.500882Z 0 [Note] InnoDB: 5.7.11 started; log sequence number 6741739
+2022-11-07T06:12:18.502383Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\data\ib_buffer_pool
+2022-11-07T06:12:18.508384Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-11-07T06:12:18.545883Z 0 [Note] InnoDB: Buffer pool(s) load completed at 221107  9:12:18
+2022-11-07T06:12:18.562384Z 0 [Warning] Failed to set up SSL because of the following SSL library error: SSL context is not usable without certificate and private key
+2022-11-07T06:12:18.568384Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-11-07T06:12:18.569884Z 0 [Note] IPv6 is available.
+2022-11-07T06:12:18.570383Z 0 [Note]   - '::' resolves to '::';
+2022-11-07T06:12:18.571383Z 0 [Note] Server socket created on IP: '::'.
+2022-11-07T06:12:19.630386Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-11-07T06:12:19.631384Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: ready for connections.
+Version: '5.7.11'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-11-07T06:12:47.713522Z 4 [Note] Access denied for user 'root'@'localhost' (using password: YES)
