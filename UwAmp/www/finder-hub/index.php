@@ -17,8 +17,9 @@ while ($row = mysqli_fetch_array($sqlStatus, MYSQLI_ASSOC)) {
 }
 ?>
 
+<?php include('inc_navigation.php'); ?>
 <?php include('inc_header.php'); ?>
-<?php include('inc_navigation.html'); ?>
+
 
 
 <body id="hub-body">

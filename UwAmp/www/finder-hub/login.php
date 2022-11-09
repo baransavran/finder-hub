@@ -24,6 +24,11 @@ if($_POST["email"] and $_POST["password"]){
         $user_error = true;
     }
 }
+if($_GET["action"] == "logout"){
+    unset($_SESSION["logged-in"]);
+    unset($_SESSION["user_name"]);
+    unset($_SESSION["user_id"]);
+}
 ?>
 <?php include('inc_header.php'); ?>
 <body>

@@ -6,12 +6,8 @@ if(!isset($_SESSION)){
 // $_SESSION['baran'] = "SAVRAN";
 // print_r($_SESSION);
 
-if($_SESSION["logged-in"]==true){
-
-    // GİRİLDİ
-
-} else {
-     header("Location: login.php");
+if(!$_SESSION["logged-in"]){
+    header("Location: login.php");
     exit;
 }
 ?>
