@@ -1214,3 +1214,85 @@
 [Wed Nov 09 08:59:38.267541 2022] [ssl:warn] [pid 12716:tid 636] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
 [Wed Nov 09 08:59:38.267541 2022] [ssl:warn] [pid 12716:tid 636] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
 [Wed Nov 09 08:59:38.325555 2022] [mpm_winnt:notice] [pid 12716:tid 636] AH00354: Child: Starting 64 worker threads.
+[Mon Nov 14 08:52:22.765916 2022] [ssl:warn] [pid 2124:tid 604] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Nov 14 08:52:22.768429 2022] [ssl:warn] [pid 2124:tid 604] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 14 08:52:22.851435 2022] [core:warn] [pid 2124:tid 604] AH00098: pid file D:/GitHubProjects/finder-hub/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Nov 14 08:52:22.986426 2022] [ssl:warn] [pid 2124:tid 604] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Mon Nov 14 08:52:22.986930 2022] [ssl:warn] [pid 2124:tid 604] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Nov 14 08:52:22.987429 2022] [ssl:warn] [pid 2124:tid 604] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 14 08:52:23.724491 2022] [mpm_winnt:notice] [pid 2124:tid 604] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Mon Nov 14 08:52:23.724491 2022] [mpm_winnt:notice] [pid 2124:tid 604] AH00456: Server built: Jan 28 2016 09:58:25
+[Mon Nov 14 08:52:23.724491 2022] [core:notice] [pid 2124:tid 604] AH00094: Command line: 'D:\\GitHubProjects\\finder-hub\\UwAmp\\bin\\apache\\bin\\httpd.exe -d D:/GitHubProjects/finder-hub/UwAmp/bin/apache -f D:\\GitHubProjects\\finder-hub\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Mon Nov 14 08:52:23.726914 2022] [mpm_winnt:notice] [pid 2124:tid 604] AH00418: Parent: Created child process 9944
+[Mon Nov 14 08:52:24.967428 2022] [ssl:warn] [pid 9944:tid 552] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Nov 14 08:52:24.968428 2022] [ssl:warn] [pid 9944:tid 552] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 14 08:52:25.138913 2022] [ssl:warn] [pid 9944:tid 552] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Mon Nov 14 08:52:25.139914 2022] [ssl:warn] [pid 9944:tid 552] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Mon Nov 14 08:52:25.139914 2022] [ssl:warn] [pid 9944:tid 552] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 14 08:52:25.182943 2022] [mpm_winnt:notice] [pid 9944:tid 552] AH00354: Child: Starting 64 worker threads.
+[Mon Nov 14 09:25:38.450131 2022] [:error] [pid 9944:tid 1280] [client ::1:53053] PHP Warning:  Invalid argument supplied for foreach() in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php on line 20, referer: http://localhost/finder-hub/users.php
+[Mon Nov 14 09:25:38.450131 2022] [:error] [pid 9944:tid 1280] [client ::1:53053] PHP Stack trace:, referer: http://localhost/finder-hub/users.php
+[Mon Nov 14 09:25:38.450131 2022] [:error] [pid 9944:tid 1280] [client ::1:53053] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php:0, referer: http://localhost/finder-hub/users.php
+'id' is not recognized as an internal or external command,
+operable program or batch file.
+'id' is not recognized as an internal or external command,
+operable program or batch file.
+[Mon Nov 14 14:01:47.409234 2022] [:error] [pid 9944:tid 1252] [client ::1:62479] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_devices.php on line 13, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:01:47.409234 2022] [:error] [pid 9944:tid 1252] [client ::1:62479] PHP Stack trace:, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:01:47.409736 2022] [:error] [pid 9944:tid 1252] [client ::1:62479] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_devices.php:0, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:01:47.409736 2022] [:error] [pid 9944:tid 1252] [client ::1:62479] PHP   2. mysqli_fetch_array() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_devices.php:13, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:30:48.434850 2022] [:error] [pid 9944:tid 1252] [client ::1:62703] PHP Warning:  in_array() expects parameter 2 to be array, null given in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php on line 18, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:30:48.434850 2022] [:error] [pid 9944:tid 1252] [client ::1:62703] PHP Stack trace:, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:30:48.434850 2022] [:error] [pid 9944:tid 1252] [client ::1:62703] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php:0, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:30:48.434850 2022] [:error] [pid 9944:tid 1252] [client ::1:62703] PHP   2. in_array() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php:18, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:31:13.369777 2022] [:error] [pid 9944:tid 1252] [client ::1:62710] PHP Warning:  in_array() expects parameter 2 to be array, null given in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php on line 18, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:31:13.369777 2022] [:error] [pid 9944:tid 1252] [client ::1:62710] PHP Stack trace:, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:31:13.369777 2022] [:error] [pid 9944:tid 1252] [client ::1:62710] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php:0, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:31:13.369777 2022] [:error] [pid 9944:tid 1252] [client ::1:62710] PHP   2. in_array() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php:18, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:31:34.987581 2022] [:error] [pid 9944:tid 1252] [client ::1:62717] PHP Fatal error:  Cannot use [] for reading in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php on line 18, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:32:52.986481 2022] [:error] [pid 9944:tid 1252] [client ::1:62744] PHP Warning:  Invalid argument supplied for foreach() in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php on line 18, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:32:52.986481 2022] [:error] [pid 9944:tid 1252] [client ::1:62744] PHP Stack trace:, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:32:52.986481 2022] [:error] [pid 9944:tid 1252] [client ::1:62744] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php:0, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:54:16.088805 2022] [:error] [pid 9944:tid 1252] [client ::1:62856] PHP Fatal error:  Cannot use [] for reading in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php on line 21, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:54:23.492318 2022] [:error] [pid 9944:tid 1252] [client ::1:62859] PHP Warning:  in_array() expects parameter 2 to be array, null given in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php on line 21, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:54:23.492318 2022] [:error] [pid 9944:tid 1252] [client ::1:62859] PHP Stack trace:, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:54:23.492318 2022] [:error] [pid 9944:tid 1252] [client ::1:62859] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php:0, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:54:23.492865 2022] [:error] [pid 9944:tid 1252] [client ::1:62859] PHP   2. in_array() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php:21, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 14:54:32.378639 2022] [:error] [pid 9944:tid 1252] [client ::1:62866] PHP Fatal error:  Cannot use [] for reading in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\users.php on line 21, referer: http://localhost/finder-hub/pro_general.php
+[Mon Nov 14 15:58:54.465992 2022] [:error] [pid 9944:tid 1252] [client ::1:63423] PHP Warning:  Cannot modify header information - headers already sent by (output started at D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\inc_navigation.php:16) in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\inc_projects_main.php on line 20
+[Mon Nov 14 15:58:54.465992 2022] [:error] [pid 9944:tid 1252] [client ::1:63423] PHP Stack trace:
+[Mon Nov 14 15:58:54.465992 2022] [:error] [pid 9944:tid 1252] [client ::1:63423] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_general.php:0
+[Mon Nov 14 15:58:54.465992 2022] [:error] [pid 9944:tid 1252] [client ::1:63423] PHP   2. include() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_general.php:7
+[Mon Nov 14 15:58:54.465992 2022] [:error] [pid 9944:tid 1252] [client ::1:63423] PHP   3. header() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\inc_projects_main.php:20
+[Mon Nov 14 16:08:02.835129 2022] [:error] [pid 9944:tid 1284] [client ::1:63570] PHP Warning:  Cannot modify header information - headers already sent by (output started at D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\inc_navigation.php:16) in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\inc_projects_main.php on line 20
+[Mon Nov 14 16:08:02.835129 2022] [:error] [pid 9944:tid 1284] [client ::1:63570] PHP Stack trace:
+[Mon Nov 14 16:08:02.835129 2022] [:error] [pid 9944:tid 1284] [client ::1:63570] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_messages.php:0
+[Mon Nov 14 16:08:02.835129 2022] [:error] [pid 9944:tid 1284] [client ::1:63570] PHP   2. include() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_messages.php:10
+[Mon Nov 14 16:08:02.835129 2022] [:error] [pid 9944:tid 1284] [client ::1:63570] PHP   3. header() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\inc_projects_main.php:20
+[Mon Nov 14 16:38:39.728131 2022] [:error] [pid 9944:tid 1284] [client ::1:63792] PHP Warning:  include(inc_projects_select.php): failed to open stream: No such file or directory in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_general.php on line 10, referer: http://localhost/finder-hub/index.php
+[Mon Nov 14 16:38:39.728131 2022] [:error] [pid 9944:tid 1284] [client ::1:63792] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Nov 14 16:38:39.728131 2022] [:error] [pid 9944:tid 1284] [client ::1:63792] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_general.php:0, referer: http://localhost/finder-hub/index.php
+[Mon Nov 14 16:38:39.728131 2022] [:error] [pid 9944:tid 1284] [client ::1:63792] PHP Warning:  include(): Failed opening 'inc_projects_select.php' for inclusion (include_path='.;C:\\php\\pear') in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_general.php on line 10, referer: http://localhost/finder-hub/index.php
+[Mon Nov 14 16:38:39.728131 2022] [:error] [pid 9944:tid 1284] [client ::1:63792] PHP Stack trace:, referer: http://localhost/finder-hub/index.php
+[Mon Nov 14 16:38:39.728131 2022] [:error] [pid 9944:tid 1284] [client ::1:63792] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_general.php:0, referer: http://localhost/finder-hub/index.php
+[Mon Nov 14 16:53:19.980344 2022] [:error] [pid 9944:tid 1284] [client ::1:63889] PHP Warning:  Cannot modify header information - headers already sent by (output started at D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\inc_navigation.php:16) in D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\inc_projects_main.php on line 20
+[Mon Nov 14 16:53:19.980344 2022] [:error] [pid 9944:tid 1284] [client ::1:63889] PHP Stack trace:
+[Mon Nov 14 16:53:19.980344 2022] [:error] [pid 9944:tid 1284] [client ::1:63889] PHP   1. {main}() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_messages.php:0
+[Mon Nov 14 16:53:19.980344 2022] [:error] [pid 9944:tid 1284] [client ::1:63889] PHP   2. include() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\pro_messages.php:7
+[Mon Nov 14 16:53:19.980344 2022] [:error] [pid 9944:tid 1284] [client ::1:63889] PHP   3. header() D:\\GitHubProjects\\finder-hub\\UwAmp\\www\\finder-hub\\inc_projects_main.php:20
+[Tue Nov 15 09:02:28.941779 2022] [ssl:warn] [pid 5436:tid 640] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Nov 15 09:02:28.943279 2022] [ssl:warn] [pid 5436:tid 640] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 15 09:02:29.004279 2022] [core:warn] [pid 5436:tid 640] AH00098: pid file D:/GitHubProjects/finder-hub/UwAmp/bin/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Nov 15 09:02:29.121278 2022] [ssl:warn] [pid 5436:tid 640] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Tue Nov 15 09:02:29.122279 2022] [ssl:warn] [pid 5436:tid 640] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Nov 15 09:02:29.122279 2022] [ssl:warn] [pid 5436:tid 640] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 15 09:02:29.975281 2022] [mpm_winnt:notice] [pid 5436:tid 640] AH00455: Apache/2.4.18 (Win32) OpenSSL/1.0.2f PHP/5.6.18 configured -- resuming normal operations
+[Tue Nov 15 09:02:29.975281 2022] [mpm_winnt:notice] [pid 5436:tid 640] AH00456: Server built: Jan 28 2016 09:58:25
+[Tue Nov 15 09:02:29.975281 2022] [core:notice] [pid 5436:tid 640] AH00094: Command line: 'D:\\GitHubProjects\\finder-hub\\UwAmp\\bin\\apache\\bin\\httpd.exe -d D:/GitHubProjects/finder-hub/UwAmp/bin/apache -f D:\\GitHubProjects\\finder-hub\\UwAmp\\bin\\apache\\conf\\httpd.conf'
+[Tue Nov 15 09:02:29.980782 2022] [mpm_winnt:notice] [pid 5436:tid 640] AH00418: Parent: Created child process 2832
+[Tue Nov 15 09:02:31.218779 2022] [ssl:warn] [pid 2832:tid 636] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Nov 15 09:02:31.219778 2022] [ssl:warn] [pid 2832:tid 636] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 15 09:02:31.405790 2022] [ssl:warn] [pid 2832:tid 636] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Tue Nov 15 09:02:31.406780 2022] [ssl:warn] [pid 2832:tid 636] AH01906: main-serveur:443:0 server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Tue Nov 15 09:02:31.406780 2022] [ssl:warn] [pid 2832:tid 636] AH01909: main-serveur:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 15 09:02:31.455779 2022] [mpm_winnt:notice] [pid 2832:tid 636] AH00354: Child: Starting 64 worker threads.

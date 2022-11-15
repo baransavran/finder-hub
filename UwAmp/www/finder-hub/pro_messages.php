@@ -3,11 +3,12 @@
 <?php include('inc_navigation.php'); ?>
 <?php include('inc_mysql_connect.php'); ?>
 
-<?php $currentPage = 'messages' ?>
+<?php $currentPage = 'general' ?>
+<?php include('inc_projects_main.php'); ?>
+
 
 
 <body>
-    <?php include('inc_projects_main.php'); ?>
     This is messages tab
     
 </body>

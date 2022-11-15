@@ -11,17 +11,27 @@ if($_POST["email"] and $_POST["password"]){
 
     $sqlLogin = $mysqli->query("SELECT `*` FROM `user` WHERE `password`='$password' AND `email`='$email' LIMIT 1");
     $resultLogin = mysqli_fetch_array($sqlLogin, MYSQLI_ASSOC);
+    
     if(sizeof($resultLogin)>0){
+        $user_id = $resultLogin['id'];
+        $sqlGetRole = $mysqli->query("SELECT DISTINCT `roles`.`user_type` FROM `user`,`roles` WHERE `user`.`id` = `roles`.`user_id` AND `user`.id = '$user_id'");
 
-        $_SESSION["logged-in"] = true;
+        $_SESSION["logged-in"] = 1;
         $_SESSION["user_name"] = $resultLogin["name"];
-        $_SESSION["user_id"] = $resultLogin["id"];
+        $_SESSION["user_id"] = $user_id;
+        $_SESSION["is_project_member"] = 0;
+        while ($row = mysqli_fetch_array($sqlGetRole, MYSQLI_ASSOC)) {
+            if($row['user_type']=='project_member'){
+                $_SESSION["is_project_member"] = 1;
+            }
+        }
+        
 
         header("Location: index.php");
         exit;
 
     } else {
-        $user_error = true;
+        $user_error = 1;
     }
 }
 if($_GET["action"] == "logout"){

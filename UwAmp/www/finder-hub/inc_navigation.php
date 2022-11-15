@@ -1,3 +1,7 @@
+<?php
+
+?>
+
 <nav class="navbar navbar-expand-lg navbar-dark" id="sideNav" style="background-color: #003366;">
     <a class="navbar-brand js-scroll-trigger" href="#page-top">
         <span class="d-block d-lg-none">Finder</span>
@@ -9,6 +13,9 @@
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="/finder-hub/index.php">HUB</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="/finder-hub/logs.php">Logs</a></li>
             <li class="nav-item"><a class="nav-link js-scroll-trigger" href="/finder-hub/pro_general.php">Projects</a></li>
+            <?php if($_SESSION["is_project_member"]==true){ ?>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="/finder-hub/users.php">Users</a></li>
+            <?php } ?>
         </ul>
     </div>
 </nav>

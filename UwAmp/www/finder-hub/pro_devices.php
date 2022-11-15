@@ -17,7 +17,7 @@ while ($row = mysqli_fetch_array($sqlDevice, MYSQLI_ASSOC)) {
 
 
 <body>
-    
+
     <div class="row mb-3 m-2">
         <div class="col-8">
             <h4>Devices</h4>
@@ -31,7 +31,16 @@ while ($row = mysqli_fetch_array($sqlDevice, MYSQLI_ASSOC)) {
             </div>
         </div>
         <div class="col-1">
-            <input class="btn btn-secondary shadow" type="button" value="Add Device">
+            <button class="btn btn-secondary shadow" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop" aria-controls="offcanvasTop">Add Device</button>
+        </div>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+            <div class="offcanvas-header">
+                <h5 id="offcanvasRightLabel">Offcanvas right</h5>
+                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                ...
+            </div>
         </div>
     </div>
     <table class="table shadow">
@@ -53,21 +62,21 @@ while ($row = mysqli_fetch_array($sqlDevice, MYSQLI_ASSOC)) {
         </thead>
         <tbody>
             <?php
-                foreach ($deviceList as $device) {
-                    echo '<tr>';
-                    echo '<td scope="row">' . $device["id"] . '</td>';
-                    echo '<td>' . $device["name"] . '</td>';
-                    echo '<td>' . $device["type"] . '</td>';
-                    echo '<td>' . $device["facility_name"] . '</td>';
-                    echo '<td>' . $device["otf_no"] . '</td>';
-                    echo '<td>' . $device["otf_date"] . '</td>';
-                    echo '<td>' . $device["waybill_no"] . '</td>';
-                    echo '<td>' . $device["waybill_date"] . '</td>';
-                    echo '<td>' . $device["invoice_no"] . '</td>';
-                    echo '<td>' . $device["invoice_date"] . '</td>';
-                    echo '<td>' . 'X' . '</td>';
-                    echo '</tr>';
-                }
+            foreach ($deviceList as $device) {
+                echo '<tr>';
+                echo '<td scope="row">' . $device["id"] . '</td>';
+                echo '<td>' . $device["name"] . '</td>';
+                echo '<td>' . $device["type"] . '</td>';
+                echo '<td>' . $device["facility_name"] . '</td>';
+                echo '<td>' . $device["otf_no"] . '</td>';
+                echo '<td>' . $device["otf_date"] . '</td>';
+                echo '<td>' . $device["waybill_no"] . '</td>';
+                echo '<td>' . $device["waybill_date"] . '</td>';
+                echo '<td>' . $device["invoice_no"] . '</td>';
+                echo '<td>' . $device["invoice_date"] . '</td>';
+                echo '<td>' . 'X' . '</td>';
+                echo '</tr>';
+            }
             ?>
         </tbody>
     </table>
