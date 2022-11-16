@@ -1,12 +1,12 @@
 <?php include('inc_security.php'); ?>
-<?php include('inc_header.php'); ?>
-<?php include('inc_navigation.php'); ?>
 <?php include('inc_mysql_connect.php'); ?>
 
-<?php $currentPage = 'general' ?>
+
+
+<?php $currentPage = 'messages' ?>
+<?php include('inc_header.php'); ?>
+<?php include('inc_navigation.php'); ?>
 <?php include('inc_projects_main.php'); ?>
-
-
 
 <body>
     This is messages tab

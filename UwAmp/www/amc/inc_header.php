@@ -14,5 +14,6 @@
     <script src="js/bootstrap.bundle.min.js"></script>
 
     <!-- Custom Content -->
+    <script src="https://kit.fontawesome.com/b4a83cf440.js" crossorigin="anonymous"></script>
     <link href="css/style.css" rel="stylesheet" />
 </head>

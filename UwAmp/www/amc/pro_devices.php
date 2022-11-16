@@ -1,11 +1,12 @@
 <?php include('inc_security.php'); ?>
-<?php include('inc_header.php'); ?>
-<?php include('inc_navigation.php'); ?>
 <?php include('inc_mysql_connect.php'); ?>
 
-<?php $currentPage = 'devices' ?>
-<?php include('inc_projects_main.php'); ?>
 
+
+<?php $currentPage = 'devices' ?>
+<?php include('inc_header.php'); ?>
+<?php include('inc_navigation.php'); ?>
+<?php include('inc_projects_main.php'); ?>
 
 <?php
 $sqlDevice = $mysqli->query("SELECT modem.*,facility.name AS facility_name FROM modem INNER JOIN facility ON facility.id = modem.facility_id WHERE facility.project_id = $project_id");
@@ -18,11 +19,11 @@ while ($row = mysqli_fetch_array($sqlDevice, MYSQLI_ASSOC)) {
 
 <body>
 
-    <div class="row mb-3 m-2">
+    <div class="row mb-3 m-2 justify-content-between">
         <div class="col-8">
             <h4>Devices</h4>
         </div>
-        <div class="col-3">
+        <div class="col-auto">
             <div class="input-group">
                 <div class="input-group-prepend shadow">
                     <span class="input-group-text" id="basic-addon1">Search</span>
@@ -30,18 +31,22 @@ while ($row = mysqli_fetch_array($sqlDevice, MYSQLI_ASSOC)) {
                 <input type="text" class="form-control shadow" placeholder="Device ID" aria-label="device-id" aria-describedby="basic-addon1">
             </div>
         </div>
-        <div class="col-1">
-            <button class="btn btn-secondary shadow" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop" aria-controls="offcanvasTop">Add Device</button>
-        </div>
+        <?php if($_SESSION["is_project_member"]){ ?>
+        <div class="col-auto">
+        <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">Add Device</button>
+
         <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
             <div class="offcanvas-header">
-                <h5 id="offcanvasRightLabel">Offcanvas right</h5>
-                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                <h5 class="offcanvas-title" id="offcanvasRightLabel">Offcanvas right</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
             </div>
             <div class="offcanvas-body">
                 ...
             </div>
         </div>
+        </div>
+        <?php }?>
+    </div>
     </div>
     <table class="table shadow">
         <?php print_r($project_id) ?>
@@ -74,7 +79,9 @@ while ($row = mysqli_fetch_array($sqlDevice, MYSQLI_ASSOC)) {
                 echo '<td>' . $device["waybill_date"] . '</td>';
                 echo '<td>' . $device["invoice_no"] . '</td>';
                 echo '<td>' . $device["invoice_date"] . '</td>';
-                echo '<td>' . 'X' . '</td>';
+                echo '<td>';
+                echo '<i class="fa-solid fa-trash-can fa-spin-hover" style="color: red;"></i>';
+                echo '</td>';
                 echo '</tr>';
             }
             ?>
@@ -83,29 +90,5 @@ while ($row = mysqli_fetch_array($sqlDevice, MYSQLI_ASSOC)) {
 
 </body>
 <style>
-    /*
-    table {
-        margin: 10px;
-    }
-
-    th {
-        border-bottom: 1px solid #000;
-        padding-left: 8px;
-        padding-right: 8px;
-    }
-
-    td {
-        border-bottom: 1px solid #666;
-        color: #000;
-    }
-
-    tr:nth-child(even) {
-        background-color: #f2f2f2;
-    }
-
-    tr:hover {
-        background-color: lightblue;
-    }
-    */
 </style>
 <?php include('inc_footer.html'); ?>

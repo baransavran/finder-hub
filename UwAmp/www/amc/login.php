@@ -38,6 +38,7 @@ if($_GET["action"] == "logout"){
     unset($_SESSION["logged-in"]);
     unset($_SESSION["user_name"]);
     unset($_SESSION["user_id"]);
+    unset($_SESSION["is_project_member"]);
 }
 ?>
 <?php include('inc_header.php'); ?>

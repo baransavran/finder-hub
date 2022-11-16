@@ -1,8 +1,8 @@
 <?php
 $user_id = $_SESSION['user_id'];
-$sqlProject = $mysqli->query("SELECT project.* FROM project, roles WHERE project.id = roles.project_id AND roles.user_id='$user_id'");
+$sqlProjects = $mysqli->query("SELECT project.id,project.name FROM project, roles WHERE project.id = roles.project_id AND roles.user_id='$user_id'");
 $projectList = array();
-while ($row = mysqli_fetch_array($sqlProject, MYSQLI_ASSOC)) {
+while ($row = mysqli_fetch_array($sqlProjects, MYSQLI_ASSOC)) {
     $projectList[] = $row;
 }
 
