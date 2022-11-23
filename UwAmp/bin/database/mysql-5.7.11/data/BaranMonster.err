@@ -2430,3 +2430,230 @@ Version: '5.7.11'  socket: ''  port: 3306  MySQL Community Server (GPL)
 2022-11-15T14:43:32.106834Z 0 [Note] Shutting down plugin 'binlog'
 2022-11-15T14:43:32.113767Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: Shutdown complete
 
+2022-11-16T06:08:22.687778Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2022-11-16T06:08:22.687778Z 0 [Warning] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2022-11-16T06:08:22.687778Z 0 [Warning] 'NO_AUTO_CREATE_USER' sql mode was not set.
+2022-11-16T06:08:22.687778Z 0 [Warning] Insecure configuration for --secure-file-priv: Current value does not restrict location of generated files. Consider setting it to a valid, non-empty path.
+2022-11-16T06:08:22.690277Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe (mysqld 5.7.11) starting as process 1652 ...
+2022-11-16T06:08:22.755279Z 0 [ERROR] Can't open shared library 'D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\lib\plugin\keyring_file.dll' (errno: 126 Belirtilen modül bulunamadý.)
+2022-11-16T06:08:22.756779Z 0 [ERROR] Couldn't load plugin named 'keyring_file' with soname 'keyring_file.dll'.
+2022-11-16T06:08:22.764777Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-11-16T06:08:22.765777Z 0 [Note] InnoDB: Uses event mutexes
+2022-11-16T06:08:22.767278Z 0 [Note] InnoDB: Memory barrier is not used
+2022-11-16T06:08:22.768279Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2022-11-16T06:08:22.774276Z 0 [Note] InnoDB: Number of pools: 1
+2022-11-16T06:08:22.778776Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-11-16T06:08:22.868778Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-11-16T06:08:22.881279Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-11-16T06:08:22.972778Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-11-16T06:08:23.575779Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-11-16T06:08:23.579792Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-11-16T06:08:23.610290Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-11-16T06:08:23.623278Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-11-16T06:08:23.624280Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-11-16T06:08:23.626278Z 0 [Note] InnoDB: Waiting for purge to start
+2022-11-16T06:08:23.684291Z 0 [Note] InnoDB: 5.7.11 started; log sequence number 6974645
+2022-11-16T06:08:23.685779Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\data\ib_buffer_pool
+2022-11-16T06:08:23.686791Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-11-16T06:08:23.727291Z 0 [Note] InnoDB: Buffer pool(s) load completed at 221116  9:08:23
+2022-11-16T06:08:23.734279Z 0 [Warning] Failed to set up SSL because of the following SSL library error: SSL context is not usable without certificate and private key
+2022-11-16T06:08:23.739777Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-11-16T06:08:23.741279Z 0 [Note] IPv6 is available.
+2022-11-16T06:08:23.742280Z 0 [Note]   - '::' resolves to '::';
+2022-11-16T06:08:23.743278Z 0 [Note] Server socket created on IP: '::'.
+2022-11-16T06:08:24.742823Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-11-16T06:08:24.744823Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: ready for connections.
+Version: '5.7.11'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-11-16T10:01:06.467984Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 1694246ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
+2022-11-21T06:12:46.477187Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2022-11-21T06:12:46.477187Z 0 [Warning] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2022-11-21T06:12:46.477187Z 0 [Warning] 'NO_AUTO_CREATE_USER' sql mode was not set.
+2022-11-21T06:12:46.477690Z 0 [Warning] Insecure configuration for --secure-file-priv: Current value does not restrict location of generated files. Consider setting it to a valid, non-empty path.
+2022-11-21T06:12:46.479191Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe (mysqld 5.7.11) starting as process 16308 ...
+2022-11-21T06:12:46.515688Z 0 [ERROR] Can't open shared library 'D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\lib\plugin\keyring_file.dll' (errno: 126 Belirtilen modül bulunamadý.)
+2022-11-21T06:12:46.517187Z 0 [ERROR] Couldn't load plugin named 'keyring_file' with soname 'keyring_file.dll'.
+2022-11-21T06:12:46.522187Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-11-21T06:12:46.523187Z 0 [Note] InnoDB: Uses event mutexes
+2022-11-21T06:12:46.523688Z 0 [Note] InnoDB: Memory barrier is not used
+2022-11-21T06:12:46.523688Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2022-11-21T06:12:46.527187Z 0 [Note] InnoDB: Number of pools: 1
+2022-11-21T06:12:46.528687Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-11-21T06:12:46.589752Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-11-21T06:12:46.598187Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-11-21T06:12:46.670700Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-11-21T06:12:46.673694Z 0 [Note] InnoDB: Log scan progressed past the checkpoint lsn 7102028
+2022-11-21T06:12:46.674687Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 7102037
+2022-11-21T06:12:46.676724Z 0 [Note] InnoDB: Doing recovery: scanned up to log sequence number 7102037
+2022-11-21T06:12:46.677687Z 0 [Note] InnoDB: Database was not shutdown normally!
+2022-11-21T06:12:46.678187Z 0 [Note] InnoDB: Starting crash recovery.
+2022-11-21T06:12:47.242186Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-11-21T06:12:47.243186Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-11-21T06:12:47.244186Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-11-21T06:12:47.274697Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-11-21T06:12:47.281198Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-11-21T06:12:47.281698Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-11-21T06:12:47.283187Z 0 [Note] InnoDB: Waiting for purge to start
+2022-11-21T06:12:47.345198Z 0 [Note] InnoDB: 5.7.11 started; log sequence number 7102037
+2022-11-21T06:12:47.346698Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\data\ib_buffer_pool
+2022-11-21T06:12:47.347198Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-11-21T06:12:47.379698Z 0 [Note] InnoDB: Buffer pool(s) load completed at 221121  9:12:47
+2022-11-21T06:12:47.385698Z 0 [Warning] Failed to set up SSL because of the following SSL library error: SSL context is not usable without certificate and private key
+2022-11-21T06:12:47.388697Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-11-21T06:12:47.389687Z 0 [Note] IPv6 is available.
+2022-11-21T06:12:47.390197Z 0 [Note]   - '::' resolves to '::';
+2022-11-21T06:12:47.390697Z 0 [Note] Server socket created on IP: '::'.
+2022-11-21T06:12:48.022698Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-11-21T06:12:48.023197Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: ready for connections.
+Version: '5.7.11'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-11-21T09:56:35.980574Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 1993234ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
+2022-11-21T14:46:25.622599Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: Normal shutdown
+
+2022-11-21T14:46:25.626102Z 0 [Note] Giving 0 client threads a chance to die gracefully
+2022-11-21T14:46:25.627601Z 0 [Note] Shutting down slave threads
+2022-11-21T14:46:25.628101Z 0 [Note] Forcefully disconnecting 0 remaining clients
+2022-11-21T14:46:25.629101Z 0 [Note] Event Scheduler: Purging the queue. 0 events
+2022-11-21T14:46:25.633101Z 0 [Note] Binlog end
+2022-11-21T14:46:25.665602Z 0 [Note] Shutting down plugin 'ngram'
+2022-11-21T14:46:25.667101Z 0 [Note] Shutting down plugin 'partition'
+2022-11-21T14:46:25.667600Z 0 [Note] Shutting down plugin 'BLACKHOLE'
+2022-11-21T14:46:25.669100Z 0 [Note] Shutting down plugin 'ARCHIVE'
+2022-11-21T14:46:25.669598Z 0 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2022-11-21T14:46:25.670098Z 0 [Note] Shutting down plugin 'MRG_MYISAM'
+2022-11-21T14:46:25.671098Z 0 [Note] Shutting down plugin 'MyISAM'
+2022-11-21T14:46:25.672100Z 0 [Note] Shutting down plugin 'INNODB_SYS_VIRTUAL'
+2022-11-21T14:46:25.673100Z 0 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2022-11-21T14:46:25.674101Z 0 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2022-11-21T14:46:25.674598Z 0 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2022-11-21T14:46:25.675098Z 0 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2022-11-21T14:46:25.676098Z 0 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2022-11-21T14:46:25.676598Z 0 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2022-11-21T14:46:25.677098Z 0 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2022-11-21T14:46:25.677598Z 0 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2022-11-21T14:46:25.678599Z 0 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2022-11-21T14:46:25.679100Z 0 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2022-11-21T14:46:25.679600Z 0 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2022-11-21T14:46:25.680100Z 0 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2022-11-21T14:46:25.681099Z 0 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2022-11-21T14:46:25.681601Z 0 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2022-11-21T14:46:25.682604Z 0 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2022-11-21T14:46:25.683103Z 0 [Note] Shutting down plugin 'INNODB_METRICS'
+2022-11-21T14:46:25.683601Z 0 [Note] Shutting down plugin 'INNODB_TEMP_TABLE_INFO'
+2022-11-21T14:46:25.684599Z 0 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2022-11-21T14:46:25.685100Z 0 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2022-11-21T14:46:25.685599Z 0 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2022-11-21T14:46:25.686599Z 0 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2022-11-21T14:46:25.687101Z 0 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2022-11-21T14:46:25.688100Z 0 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2022-11-21T14:46:25.688599Z 0 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2022-11-21T14:46:25.689601Z 0 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2022-11-21T14:46:25.690099Z 0 [Note] Shutting down plugin 'INNODB_CMP'
+2022-11-21T14:46:25.690599Z 0 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2022-11-21T14:46:25.691099Z 0 [Note] Shutting down plugin 'INNODB_LOCKS'
+2022-11-21T14:46:25.692099Z 0 [Note] Shutting down plugin 'INNODB_TRX'
+2022-11-21T14:46:25.692598Z 0 [Note] Shutting down plugin 'InnoDB'
+2022-11-21T14:46:25.694599Z 0 [Note] InnoDB: FTS optimize thread exiting.
+2022-11-21T14:46:25.696102Z 0 [Note] InnoDB: Starting shutdown...
+2022-11-21T14:46:25.800112Z 0 [Note] InnoDB: Dumping buffer pool(s) to D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\data\ib_buffer_pool
+2022-11-21T14:46:25.804103Z 0 [Note] InnoDB: Buffer pool(s) dump completed at 221121 17:46:25
+2022-11-21T14:46:26.956524Z 0 [Note] InnoDB: Shutdown completed; log sequence number 7155103
+2022-11-21T14:46:26.961047Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-11-21T14:46:26.961511Z 0 [Note] Shutting down plugin 'MEMORY'
+2022-11-21T14:46:26.962015Z 0 [Note] Shutting down plugin 'CSV'
+2022-11-21T14:46:26.962540Z 0 [Note] Shutting down plugin 'sha256_password'
+2022-11-21T14:46:26.963014Z 0 [Note] Shutting down plugin 'mysql_native_password'
+2022-11-21T14:46:26.963513Z 0 [Note] Shutting down plugin 'binlog'
+2022-11-21T14:46:26.970503Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: Shutdown complete
+
+2022-11-22T06:20:24.673709Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2022-11-22T06:20:24.674209Z 0 [Warning] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2022-11-22T06:20:24.674209Z 0 [Warning] 'NO_AUTO_CREATE_USER' sql mode was not set.
+2022-11-22T06:20:24.674209Z 0 [Warning] Insecure configuration for --secure-file-priv: Current value does not restrict location of generated files. Consider setting it to a valid, non-empty path.
+2022-11-22T06:20:24.675210Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe (mysqld 5.7.11) starting as process 12948 ...
+2022-11-22T06:20:24.735709Z 0 [ERROR] Can't open shared library 'D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\lib\plugin\keyring_file.dll' (errno: 126 Belirtilen modül bulunamadý.)
+2022-11-22T06:20:24.737210Z 0 [ERROR] Couldn't load plugin named 'keyring_file' with soname 'keyring_file.dll'.
+2022-11-22T06:20:24.744711Z 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2022-11-22T06:20:24.745709Z 0 [Note] InnoDB: Uses event mutexes
+2022-11-22T06:20:24.746209Z 0 [Note] InnoDB: Memory barrier is not used
+2022-11-22T06:20:24.747216Z 0 [Note] InnoDB: Compressed tables use zlib 1.2.3
+2022-11-22T06:20:24.752210Z 0 [Note] InnoDB: Number of pools: 1
+2022-11-22T06:20:24.755713Z 0 [Note] InnoDB: Not using CPU crc32 instructions
+2022-11-22T06:20:24.833709Z 0 [Note] InnoDB: Initializing buffer pool, total size = 128M, instances = 1, chunk size = 128M
+2022-11-22T06:20:24.840707Z 0 [Note] InnoDB: Completed initialization of buffer pool
+2022-11-22T06:20:24.911708Z 0 [Note] InnoDB: Highest supported file format is Barracuda.
+2022-11-22T06:20:25.369208Z 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2022-11-22T06:20:25.370721Z 0 [Note] InnoDB: Setting file '.\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2022-11-22T06:20:25.404208Z 0 [Note] InnoDB: File '.\ibtmp1' size is now 12 MB.
+2022-11-22T06:20:25.412208Z 0 [Note] InnoDB: 96 redo rollback segment(s) found. 96 redo rollback segment(s) are active.
+2022-11-22T06:20:25.412708Z 0 [Note] InnoDB: 32 non-redo rollback segment(s) are active.
+2022-11-22T06:20:25.413708Z 0 [Note] InnoDB: Waiting for purge to start
+2022-11-22T06:20:25.470208Z 0 [Note] InnoDB: 5.7.11 started; log sequence number 7155103
+2022-11-22T06:20:25.471709Z 0 [Note] InnoDB: Loading buffer pool(s) from D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\data\ib_buffer_pool
+2022-11-22T06:20:25.472209Z 0 [Note] Plugin 'FEDERATED' is disabled.
+2022-11-22T06:20:25.505708Z 0 [Note] InnoDB: Buffer pool(s) load completed at 221122  9:20:25
+2022-11-22T06:20:25.509208Z 0 [Warning] Failed to set up SSL because of the following SSL library error: SSL context is not usable without certificate and private key
+2022-11-22T06:20:25.512209Z 0 [Note] Server hostname (bind-address): '*'; port: 3306
+2022-11-22T06:20:25.513209Z 0 [Note] IPv6 is available.
+2022-11-22T06:20:25.513709Z 0 [Note]   - '::' resolves to '::';
+2022-11-22T06:20:25.514717Z 0 [Note] Server socket created on IP: '::'.
+2022-11-22T06:20:26.211709Z 0 [Note] Event Scheduler: Loaded 0 events
+2022-11-22T06:20:26.212709Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: ready for connections.
+Version: '5.7.11'  socket: ''  port: 3306  MySQL Community Server (GPL)
+2022-11-22T10:01:11.732570Z 0 [Note] InnoDB: page_cleaner: 1000ms intended loop took 2077551ms. The settings might not be optimal. (flushed=0 and evicted=0, during the time.)
+2022-11-22T14:37:47.458735Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: Normal shutdown
+
+2022-11-22T14:37:47.460747Z 0 [Note] Giving 0 client threads a chance to die gracefully
+2022-11-22T14:37:47.461734Z 0 [Note] Shutting down slave threads
+2022-11-22T14:37:47.462747Z 0 [Note] Forcefully disconnecting 0 remaining clients
+2022-11-22T14:37:47.463751Z 0 [Note] Event Scheduler: Purging the queue. 0 events
+2022-11-22T14:37:47.465253Z 0 [Note] Binlog end
+2022-11-22T14:37:47.485737Z 0 [Note] Shutting down plugin 'ngram'
+2022-11-22T14:37:47.486889Z 0 [Note] Shutting down plugin 'partition'
+2022-11-22T14:37:47.487412Z 0 [Note] Shutting down plugin 'BLACKHOLE'
+2022-11-22T14:37:47.487915Z 0 [Note] Shutting down plugin 'ARCHIVE'
+2022-11-22T14:37:47.487915Z 0 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2022-11-22T14:37:47.488941Z 0 [Note] Shutting down plugin 'MRG_MYISAM'
+2022-11-22T14:37:47.489409Z 0 [Note] Shutting down plugin 'MyISAM'
+2022-11-22T14:37:47.492244Z 0 [Note] Shutting down plugin 'INNODB_SYS_VIRTUAL'
+2022-11-22T14:37:47.492741Z 0 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2022-11-22T14:37:47.493238Z 0 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2022-11-22T14:37:47.493769Z 0 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2022-11-22T14:37:47.494269Z 0 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2022-11-22T14:37:47.494739Z 0 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2022-11-22T14:37:47.495730Z 0 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2022-11-22T14:37:47.496232Z 0 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2022-11-22T14:37:47.496727Z 0 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2022-11-22T14:37:47.497227Z 0 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2022-11-22T14:37:47.497727Z 0 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2022-11-22T14:37:47.498741Z 0 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2022-11-22T14:37:47.499239Z 0 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2022-11-22T14:37:47.499742Z 0 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2022-11-22T14:37:47.500739Z 0 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2022-11-22T14:37:47.501264Z 0 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2022-11-22T14:37:47.501748Z 0 [Note] Shutting down plugin 'INNODB_METRICS'
+2022-11-22T14:37:47.502259Z 0 [Note] Shutting down plugin 'INNODB_TEMP_TABLE_INFO'
+2022-11-22T14:37:47.503228Z 0 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2022-11-22T14:37:47.503742Z 0 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2022-11-22T14:37:47.504241Z 0 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2022-11-22T14:37:47.505240Z 0 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2022-11-22T14:37:47.505738Z 0 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2022-11-22T14:37:47.506237Z 0 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2022-11-22T14:37:47.507237Z 0 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2022-11-22T14:37:47.507737Z 0 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2022-11-22T14:37:47.508728Z 0 [Note] Shutting down plugin 'INNODB_CMP'
+2022-11-22T14:37:47.509241Z 0 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2022-11-22T14:37:47.510243Z 0 [Note] Shutting down plugin 'INNODB_LOCKS'
+2022-11-22T14:37:47.510740Z 0 [Note] Shutting down plugin 'INNODB_TRX'
+2022-11-22T14:37:47.511239Z 0 [Note] Shutting down plugin 'InnoDB'
+2022-11-22T14:37:47.512247Z 0 [Note] InnoDB: FTS optimize thread exiting.
+2022-11-22T14:37:47.513228Z 0 [Note] InnoDB: Starting shutdown...
+2022-11-22T14:37:47.620772Z 0 [Note] InnoDB: Dumping buffer pool(s) to D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\data\ib_buffer_pool
+2022-11-22T14:37:47.622783Z 0 [Note] InnoDB: Buffer pool(s) dump completed at 221122 17:37:47
+2022-11-22T14:37:48.525402Z 0 [Note] InnoDB: Shutdown completed; log sequence number 7392167
+2022-11-22T14:37:48.532191Z 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2022-11-22T14:37:48.532753Z 0 [Note] Shutting down plugin 'MEMORY'
+2022-11-22T14:37:48.533193Z 0 [Note] Shutting down plugin 'CSV'
+2022-11-22T14:37:48.533655Z 0 [Note] Shutting down plugin 'sha256_password'
+2022-11-22T14:37:48.534225Z 0 [Note] Shutting down plugin 'mysql_native_password'
+2022-11-22T14:37:48.535195Z 0 [Note] Shutting down plugin 'binlog'
+2022-11-22T14:37:48.537155Z 0 [Note] D:\GitHubProjects\finder-hub\UwAmp\bin\database\mysql-5.7.11\bin\mysqld.exe: Shutdown complete
+
