@@ -19,14 +19,12 @@ if($_POST["email"] and $_POST["password"]){
         $_SESSION["logged-in"] = 1;
         $_SESSION["user_name"] = $resultLogin["name"];
         $_SESSION["user_id"] = $user_id;
-        $_SESSION["is_project_member"] = 0;
+        $_SESSION["is_superuser"] = 0;
         while ($row = mysqli_fetch_array($sqlGetRole, MYSQLI_ASSOC)) {
-            if($row['user_type']=='project_member'){
-                $_SESSION["is_project_member"] = 1;
+            if($row['user_type']=='superuser'){
+                $_SESSION["is_superuser"] = 1;
             }
         }
-        
-
         header("Location: index.php");
         exit;
 
@@ -38,7 +36,9 @@ if($_GET["action"] == "logout"){
     unset($_SESSION["logged-in"]);
     unset($_SESSION["user_name"]);
     unset($_SESSION["user_id"]);
-    unset($_SESSION["is_project_member"]);
+    unset($_SESSION["is_superuser"]);
+    unset($_SESSION["is_projectmanager"]);
+    session_destroy();
 }
 ?>
 <?php include('inc_header.php'); ?>

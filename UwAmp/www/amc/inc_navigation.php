@@ -15,7 +15,7 @@
                 <li class="nav-item"><a class="nav-link" href="/amc/index.php">HUB</a></li>
                 <li class="nav-item"><a class="nav-link" href="/amc/logs.php">Logs</a></li>
                 <li class="nav-item"><a class="nav-link" href="/amc/pro_general.php">Projects</a></li>
-                <?php if ($_SESSION["is_project_member"] == true) { ?>
+                <?php if ($_SESSION["is_superuser"]){ ?>
                     <li class="nav-item"><a class="nav-link" href="/amc/users.php">Users</a></li>
                 <?php } ?>
             </ul>
